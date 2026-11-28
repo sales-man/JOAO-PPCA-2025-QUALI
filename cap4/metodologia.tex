@@ -1,0 +1,79 @@
+
+\chapter{Metodologia da Pesquisa}
+\label{cap:metodologia}
+Este capítulo apresenta os procedimentos metodológicos adotados para o desenvolvimento desta pesquisa, descrevendo as etapas percorridas desde a definição da estratégia de investigação, a implementação e avaliação da plataforma experimental e resultado dos experimentos. Inicialmente, é apresentado o enquadramento metodológico da pesquisa, seguido pela modelagem do problema, o planejamento e estrutura da plataforma desenvolvida como testbed, os procedimentos de execução dos experimentos, bem como os métodos empregados para coleta, tratamento e análise dos dados. A organização metodológica proposta busca garantir a reprodutibilidade dos experimentos e fornecer uma base consistente e padronizados, para a comparação entre os resultados obtidos no testbed e aqueles reportados na literatura científica em ambientes de simulação.
+
+\section{Enquadramento Metodológico}
+\label{sec:enq-metodo}
+A presente pesquisa está inserida no paradigma \textbf{pós-positivista}, por compreender que o fenômeno investigado pode ser observado empiricamente por meio de experimentação controlada e análise quantitativa, reconhecendo que os resultados obtidos estão sujeitos às limitações quanto ao ambiente físico, aos instrumentos de medição e às condições experimentais. Quanto à sua natureza, esta pesquisa caracteriza-se como \textbf{aplicada}, pois objetiva gerar conhecimento com potencial de utilização prática no desenvolvimento e avaliação de sistemas autônomos voltados à logística inteligente e à automação industrial. 
+
+Em relação à abordagem, a pesquisa possui caráter quantitativo, fundamentando-se na coleta, mensuração e análise de indicadores objetivos de desempenho obtidos durante a execução controlada dos experimentos. Quanto aos objetivos, a pesquisa possui natureza \textbf{explicativa}, uma vez que busca identificar e compreender os fatores responsáveis pelas diferenças observadas entre os resultados obtidos em ambientes simulados e aqueles produzidos em um testbed físico experimental.
+
+A estratégia metodológica adotada é \textbf{experimental}, sendo estruturada a partir da implementação dos algoritmos selecionados em um ambiente físico controlado, no qual diferentes cenários de navegação serão reproduzidos de forma padronizada. Os experimentos permitirão comparar os resultados obtidos pelo protótipo com aqueles reportados na literatura, possibilitando a identificação das limitações e potencialidades da transferência de algoritmos do ambiente simulado para aplicações reais.
+
+Como procedimento técnico, a pesquisa compreende o desenvolvimento de um artefato \textbf{experimental}, concebido como um testbed físico implementado na forma de uma Proof of Concept (PoC). Artefato este, desenvolvido especificamente para servir como ambiente experimental destinado à implementação, execução e avaliação de algoritmos de controle e roteamento identificados na literatura.
+
+Embora a pesquisa possua caráter predominantemente experimental, o desenvolvimento do artefato é inspirado em princípios da Design Science Research (DSR), especialmente no que se refere às etapas de concepção, construção e avaliação do artefato computacional. Entretanto, diferentemente de pesquisas tipicamente enquadradas como Design Science Research, o foco desta investigação não reside na proposição de um novo artefato como principal contribuição científica, mas na utilização do artefato desenvolvido como infraestrutura experimental para geração de benchmarks padronizados de diferentes algoritmos de controle e roteamento em condições reais de operação.
+
+\section{Visão Geral da Pesquisa}
+\label{sec:visao-pesquisa}
+
+\section{Modelagem do Problema}
+\label{subsec:modelprob}
+No contexto da pesquisa, o problema a ser modelado foca em como desenvolver um Veículo Guiado Automaticamente (AGV) que seja capaz de encontrar a melhor rota possível dentro de um conjunto não ordenado de destinos em um cenário pré-estabelecido.
+O objetivo central é a criação de um sistema de transporte autônomo para ambientes mapeados e organizados, como armazéns logísticos, visando aumentar a produtividade.
+
+O ambiente de operação consiste em um circuito fechado de rotas, desenhado com faixas pretas. Para a identificação de pontos de interesse, o circuito possui faixas transversais e, nos pontos médios entre elas, pequenas faixas pretas que indicam os locais de parada ou referência para o AGV.
+
+A interação é baseada em três pilares fundamentais:
+\begin{itemize}
+\item \textbf{Capacidade de Percepção}: Utilização de sensores para "ler" o ambiente.
+\item \textbf{Capacidade de Agir}: Atuadores e motores que executam o deslocamento físico.
+\item \textbf{Robustez e Inteligência}: Lógica de controle para lidar com as situações e executar as tarefas complexas de navegação.
+\end{itemize}
+
+\section{Desenvolvimento do Artefato Experimental}
+\label{sec:devagv}
+
+\textbf{Arquitetura Geral}
+\label{subsec:design}
+O design do AGV seguiu uma estrutura de automação dividida em quatro elementos principais: controle, comando, força e sinal, que se retroalimentam. O AGV foi projetado como um veículo seguidor de linha em pequena escala, utilizando um chassi de acrílico com motores DC e rodas para locomoção.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.75\textwidth]{qualificacao/cap4/EstruturaGeral.png}
+    \caption{Estrutura conceitual do AGV.}
+    \label{fig:Arquitetura do AGV}
+\end{figure}
+
+\textbf{Hardware}
+\label{subsec:hardware}
+Esta etapa envolveu testes e revisões sucessivas da arquitetura:
+Seleção da Placa de Controle: Se decidiu por utilizar Raspberry Pi 3 Model B+ devido seu poder de processamento intermediário, interação com elementos de baixo nível utilizando linguagem de alto nível, com suporte a sistema operacional, baixo custo e fácil disponibilidade em mercados online.
+Seleção de Sensores e Atuadores: Optou-se por motores DC de xVolts, do driver de motor L293D e sensores infravermelhos TCRT5000, devido a alta disponibilidade em mercados online para adquirir, e serem componentes amplamente utilizados e com bastante documentação para desenvolvimento.
+Seleção de Chassi: Optou-se por rodas simples de x cm e um chassi de acrílico com estrutura e formato versátil e robusto, que permitisse ajustes e incrementos de componentes futuros.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{qualificacao/cap4/chassi.jpeg}
+    \caption{Chassi utilizado no AGV.}
+    \label{fig:Chassi}
+\end{figure}
+
+\textbf{Software}
+\label{subsec:Software}
+
+\subsection{Estrutura Algorítmica}
+\label{subsec:estrutura-alg}
+
+\section{Planejamento Experimental}
+\label{plan-exper}
+- Algoritmos Avaliados;
+- Cenários Experimentais;
+- Variáveis Controladas;
+- Métricas de Avaliação;
+
+\section{Procedimentos Experimentais}
+
+\section{Coleta de Dados e Métodos de Análise de Dados}
+\label{sec:coleta-dados}
