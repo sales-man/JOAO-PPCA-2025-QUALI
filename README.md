@@ -1,51 +1,83 @@
-# Treinamento de Modelos de Machine Learning para Detecção de Ransomware Baseado em Dataset Público - Um Estudo de Caso de 4 Modelos
+# [Título da Sua Dissertação / Projeto de Qualificação de Mestrado]
 
-Este repositório contém o projeto completo de pesquisa focado no treinamento de modelos de Machine Learning para detecção de ransomware através de análise de logs de eventos, desenvolvido como trabalho de conclusão da disciplina Tópicos Especiais em Inteligência Computacional Aplicada à Segurança de Sistemas, ministrada em 2026, como parte do Programa de Pós-graduação em Computação Aplicada (PPCA), vinculado ao Núcleo de Desenvolvimento Amazônico em Engenharia (NDAE), da Universidade Federal do Pará (UFPA).
+Este repositório contém o material de pesquisa, códigos-fonte, experimentos e documentação textual referentes ao **Exame de Qualificação de Mestrado**, desenvolvido no âmbito do **Programa de Pós-Graduação em Computação Aplicada (PPCA)**, vinculado ao **Núcleo de Desenvolvimento Amazônico em Engenharia (NDAE)**, da **Universidade Federal do Pará (UFPA)**.
 
-O trabalho aborda desde o processamento de dados comportamentais até a explicabilidade dos modelos.
-
-## 📌 Visão Geral
-
-Este trabalho apresenta um estudo de caso focado no treinamento e avaliação de quatro modelos de Machine Learning: `BernoulliNB`, `Random Forest`, `Logistic Regression` e `KNN`. Utilizando o dataset publico `Sgandurra 2016`, que consiste em logs de eventos de execução em sandbox (análise dinámica), com `1.524 amostras` (582 ransomware e 942 goodwares), os dados gerados foram obtidos em um ambiente controlado utilizando a ferramenta `Cuckoo Sandbox`, a metodologia empregou a técnica de `Variance Threshold` para reduzir a alta dimensionalidade de `30.967` para `485` atributos binários essenciais, como chamadas de API e operações de registro. Os modelos foram otimizados via `GridSearchCV`, resultando em desempenhos superiores para a `Regressão Logística` e `Random Forest`, ambos com F1-score acima de 96%. Adicionalmente, o estudo explorou a interpretabilidade dos modelos através de `coeficientes nativos` e do framework `SHAP`, identificando padrões comportamentais decisivos para a classificação das ameaças.
+A pesquisa investiga **[resumo breve do foco principal, ex: a aplicação de técnicas de Inteligência Computacional e Explicabilidade na detecção de ameaças cibernéticas / ransomware]**, abrangendo desde a fundamentação teórica e engenharia de dados até a validação experimental e análise crítica dos resultados.
 
 ---
 
-## 📄 Trabalho Final (Artigo Científico)
+## 📌 Visão Geral e Contexto da Pesquisa
 
-O artigo científico completo desenvolvido ao longo da disciplina, detalhando toda a fundamentação teórica, metodologia de análise dinâmica e discussão dos resultados, está disponível diretamente no caminho:
+O avanço e a sofisticação de ataques cibernéticos exigem mecanismos de defesa mais resilientes, interpretáveis e adaptáveis. Esta pesquisa de mestrado propõe **[descrever o objetivo geral do mestrado, ex: uma abordagem baseada em Aprendizado de Máquina para detecção comportamental de ransomware, mitigando limitações de técnicas tradicionais]**.
 
-👉 https://github.com/sales-man/TEICASS2026/blob/main/projeto/artigo/ArtigoTEICASS.pdf
-
----
-
-## 🌟 Destaques do Projeto
-* **Dataset de Análise Dinâmica:** Uso de logs de eventos de execução em sandbox (`Cuckoo Sandbox`) para evitar técnicas de evasão tradicionais baseadas em análise estática.
-* **Engenharia de Atributos:** Redução drástica de dimensionalidade de **30.967** para **485** atributos binários utilizando a técnica de *Variance Threshold*.
-* **Explicabilidade (XAI):** Implementação de análise interpretável via **SHAP** (*SHapley Additive exPlanations*) e coeficientes de regressão para auditar as decisões tomadas pelos modelos.
+Para o exame de qualificação, o escopo contempla:
+- **Revisão Bibliográfica / Estado da Arte:** Levantamento sistemático das principais abordagens e lacunas na literatura recente.
+- **Metodologia Proposta:** Definição da arquitetura experimental, extração/seleção de atributos e escolha dos algoritmos avaliados.
+- **Resultados Preliminares:** Validação inicial da proposta utilizando **[nome do(s) dataset(s) utilizado(s), ex: dataset Sgandurra (2016) / dados coletados em ambiente controlado]**, demonstrando a viabilidade técnica da abordagem antes da etapa final da dissertação.
 
 ---
 
-## 📊 Resultados e Desempenho
+## 📄 Texto de Qualificação (Documento Oficial)
 
-Foram testados quatro algoritmos de aprendizado de máquina com otimização rigorosa de hiperparâmetros via `GridSearchCV`. Os resultados obtidos (representando a média com intervalo de confiança de 95%) foram:
+O documento completo submetido à banca examinadora de qualificação, detalhando a contextualização, justificativa, objetivos, fundamentação teórica, metodologia, resultados preliminares e cronograma para a defesa final, está disponível diretamente no caminho:
 
-| Modelo | Acurácia (%) | Precisão (%) | Recall (%) | F1-score (%) |
+👉 `[Insira aqui o link direto para o PDF da sua Qualificação no repositório]`
+
+---
+
+## 🌟 Destaques e Contribuições Esperadas
+
+- **[Contribuição 1 - Ex: Análise Comportamental Dinâmica]:** [Breve descrição de como os dados são analisados para superar técnicas de evasão].
+- **[Contribuição 2 - Ex: Engenharia e Seleção de Atributos]:** [Breve descrição da redução de dimensionalidade ou tratamento de dados aplicado].
+- **[Contribuição 3 - Ex: Explicabilidade e Interpretabilidade (XAI)]:** [Breve descrição de como as decisões dos modelos são auditadas, ex: via SHAP, LIME ou análise de importância de atributos].
+
+---
+
+## 📊 Resultados Preliminares
+
+Abaixo estão sintetizados os resultados obtidos na etapa experimental inicial da pesquisa (validados via **[ex: validação cruzada estratificada / GridSearchCV]**):
+
+| Modelo / Abordagem | Acurácia (%) | Precisão (%) | Recall (%) | F1-score (%) |
 | :--- | :---: | :---: | :---: | :---: |
-| **Random Forest** | 97,82 ± 0,20 | 97,58 ± 0,36 | 96,70 ± 0,44 | 97,12 ± 0,26 |
-| **Logistic Regression** | 97,69 ± 0,23 | 97,35 ± 0,37 | 96,60 ± 0,43 | 96,96 ± 0,30 |
-| **KNN** | 95,58 ± 0,23 | 93,99 ± 0,62 | 94,57 ± 0,54 | 94,24 ± 0,29 |
-| **BernoulliNB** | 82,09 ± 0,57 | 71,77 ± 0,78 | 87,80 ± 0,79 | 78,94 ± 0,62 |
+| **[Modelo 1]** | --,-- ± --,-- | --,-- ± --,-- | --,-- ± --,-- | --,-- ± --,-- |
+| **[Modelo 2]** | --,-- ± --,-- | --,-- ± --,-- | --,-- ± --,-- | --,-- ± --,-- |
+| **[Modelo 3]** | --,-- ± --,-- | --,-- ± --,-- | --,-- ± --,-- | --,-- ± --,-- |
+| **[Modelo 4]** | --,-- ± --,-- | --,-- ± --,-- | --,-- ± --,-- | --,-- ± --,-- |
+
+> *Nota: Os resultados acima compõem a prova de conceito apresentada na qualificação e servirão de linha de base (baseline) para as expansões previstas no cronograma final do mestrado.*
+
+---
+
+## 🗓️ Próximos Passos (Pós-Qualificação)
+
+- [ ] Incorporar as sugestões e apontamentos da banca examinadora de qualificação.
+- [ ] Expandir os experimentos para **[novos cenários, datasets adicionais ou novos modelos]**.
+- [ ] Aprofundar a análise de **[explicabilidade / tempo de inferência / robustez adversarial]**.
+- [ ] Redação final e defesa da Dissertação de Mestrado.
 
 ---
 
 ## 📁 Estrutura do Repositório
 
 ```text
-├── aulas/                       <-- Materiais utilizados em aula
-├── projeto/                     <-- Conjunto de todo o material usado para elaborar o trabalho de conclusão da disciplina
-│   ├── artigo/                  <-- Raiz de tudo que foi usado para elaborar o artigo
-│   │   ├── ArtigoTEICASS_TeX/   <-- Projeto LaTeX do artigo
-│   │   └── cap#1#2#3#4/         <-- Materiais organizados de acordo com o conteúdo abordado em cada Capítulo/Secção
-│   ├── dataset/                 <-- Dataset original utilizado na confecção do trabalho (Sgandurra, 2016)
-│   └── dataset_tratamento/      <-- Tratamento preliminar do dataset para poder ser utilizado pelos códigos desenvolvidos
+├── docs/                        <-- Documentação textual e apresentações
+│   ├── qualificacao_TeX/        <-- Código-fonte LaTeX do texto de qualificação
+│   ├── apresentacao/            <-- Slides utilizados na defesa de qualificação
+│   └── Qualificacao_Mestrado.pdf <-- Documento compilado final
+├── experimentos/                <-- Scripts e notebooks dos experimentos preliminares
+│   ├── preprocessamento/        <-- Tratamento e engenharia de atributos
+│   ├── modelos/                 <-- Treinamento, otimização e avaliação
+│   └── xai/                     <-- Scripts de explicabilidade e geração de gráficos
+├── datasets/                    <-- Referências, scripts de download ou amostras tratadas
 └── README.md
+```
+
+---
+
+## 🎓 Informações Acadêmicas
+
+- **Discente:** [Seu Nome Completo]
+- **Orientador(a):** Prof(a). Dr(a). [Nome do Orientador]
+- **Coorientador(a):** [Nome do Coorientador, se houver]
+- **Instituição:** Universidade Federal do Pará (UFPA) – NDAE / PPCA
+- **Ano:** 2026
