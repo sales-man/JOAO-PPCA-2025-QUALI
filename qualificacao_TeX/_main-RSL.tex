@@ -1,0 +1,68 @@
+\documentclass[12pt]{article}
+
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+%\usepackage{graphicx}
+\usepackage[utf8]{inputenc} 
+\usepackage[brazil]{babel}
+\usepackage[T1]{fontenc}
+
+
+% ---
+% Pacotes para listar codigos
+% ---
+\usepackage{listings}
+\usepackage{xcolor}
+
+\lstdefinestyle{meuestilo}{
+    backgroundcolor=\color{gray!10},
+    basicstyle=\ttfamily\footnotesize,
+    breaklines=true,
+    frame=single, % Adiciona uma borda simples ao redor
+}
+\lstset{style=meuestilo}
+
+\usepackage{booktabs}
+
+%\usepackage{enumitem}
+%\usepackage{setspace}
+
+% \usepackage[]{todonotes}
+% \newcommand{\todoM}[1]{\todo[author=MA, inline,color=green!40]{#1}}
+%\newcommand{\todoB}[1]{\todo[author=BM, inline,color=blue!40]{#1}}
+
+
+%------------------------------------------ AUTOR, TITULO E DATA DE DEFESA
+
+\sloppy
+
+\title{Pesquisa e Desenvolvimento em Veículos Autónomos Guiados e Robôs Móveis Autônomos: Uma Revisão Sistemática de Literatura}
+
+\author{João Vítor Santa Brígida da Silva\inst{1}, Marcos Amaris\inst{1}}
+
+\address{Núcleo de Desenvolvimento Amazônico em Engenharia -- Universidade Federal do Pará (UFPA)\\
+Programa de Pós-graduação em Computação Aplicada -- Tucuruí - PA - Brasil  \email{joao.silva@castanhal.ufpa.br, amaris@ufpa.br}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+In recent years, there has been a notable increase in the use of Automated Guided Vehicles (AGVs) and Autonomous Mobile Robots (AMRs) in industrial and logistics environments. Given the importance of these technologies in Industry 4.0, the rapid evolution in areas such as navigation, sensors, and artificial intelligence demands detailed academic analyses to structure and synthesize current knowledge. This study presents a Systematic Literature Review (SLR) on the technological trends of AGVs and AMRs. The study examines a set of 611 articles published between 2018 and 2025 to identify trends in the advancement of autonomous mobile robotics. The study summarizes the use of different types of sensors, navigation and control methods, and artificial intelligence applications in both real-world applications and route planning for intelligent AGVs and AMRs in structured and unstructured environments.
+\end{abstract}
+
+\begin{resumo}
+Nos últimos anos, temos observado um aumento notável no uso de Veículos Guiados Automaticamente (AGVs) e Robôs Móveis Autônomos (AMRs) em ambientes industriais e de logística. Dada a importância dessas tecnologias na Indústria 4.0, a rápida evolução em áreas como navegação, sensores e inteligência artificial demanda análises acadêmicas detalhadas para organizar o conhecimento atual. Assim, este estudo oferece uma Revisão Sistemática da Literatura (RSL) sobre tendencia tecnológica dos AGVs e AMRs. A pesquisa examina um conjunto de 611 artigos publicados entre 2018 e 2025, buscando identificar as tendências de progresso na área da robótica móvel autônoma. O estudo resume o emprego de diferentes tipos de sensores, os métodos de navegação e controle, e o uso de inteligência artificial nas abordagens de aplicações e planejamento de rota de AVGs e AMRs inteligentes em ambientes estruturados e não estruturados.
+\end{resumo}
+
+\input{tex-RSL/1_intro}
+\input{tex-RSL/2_method}
+\input{tex-RSL/3_result}
+\input{tex-RSL/4_conclus}
+
+\bibliographystyle{sbc}
+\bibliography{references.bib}
+
+\end{document}

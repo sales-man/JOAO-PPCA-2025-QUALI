@@ -1,0 +1,105 @@
+\providecommand{\abntreprintinfo}[1]{%
+ \citeonline{#1}}
+\setlength{\labelsep}{0pt}\begin{thebibliography}{}
+\providecommand{\abntrefinfo}[3]{}
+\providecommand{\abntbstabout}[1]{}
+\abntbstabout{v-1.9.7 }
+
+\bibitem[Associa{\c c}\~ao Brasileira de Normas T\'ecnicas 2003]{NBR6028:2003}
+\abntrefinfo{ABNT}{ABNT}{2003}
+{ASSOCIA{\c C}\~AO BRASILEIRA DE NORMAS T\'ECNICAS. \emph{{NBR} 6028}: Resumo -
+  apresenta{\c c}{\~a}o.
+Rio de Janeiro, 2003. 2~p.}
+
+\bibitem[Cai et al. 2023]{cai2023}
+\abntrefinfo{Cai et al.}{CAI et al.}{2023}
+{CAI, Z.; LIU, J.; CHI, W.; ZHANG, B. A low-cost and robust multi-sensor data
+  fusion scheme for heterogeneous multi-robot cooperative positioning in indoor
+  environments.
+\emph{Remote Sensing}, v.~15, p.~5584, 11 2023.}
+
+\bibitem[Cormen et al. 2012]{cormen2012algoritmos}
+\abntrefinfo{Cormen et al.}{CORMEN et al.}{2012}
+{CORMEN, T.~H.; LEISERSON, C.~E.; RIVEST, R.~L.; STEIN, C. \emph{Algoritmos:
+  Teoria e Prática}. 3. ed. Rio de Janeiro: Elsevier, 2012. Tradução de
+  Arlete Simille Marques; Revisão técnica de Arnaldo Mandel.
+ISBN 978-85-352-3699-6.}
+
+\bibitem[Cristoiu et al. 2026]{cristoiu2026python}
+\abntrefinfo{Cristoiu et al.}{CRISTOIU et al.}{2026}
+{CRISTOIU, C.~A.; DR{\u{A}}GOI, M.-V.; NECHITA, R.-M.; VERDETE, B.-M.; DUDICI,
+  C.~L.; CUSMA, C.~N. Python software application for obstacle-avoiding path
+  planning in robodk using free space graph and robot level validation.
+\emph{Applied Sciences}, MDPI, v.~16, n.~10, p.~4786, 2026.}
+
+\bibitem[{European Commission} et al. 2021]{EuropeanCommission2021}
+\abntrefinfo{{European Commission} et al.}{{European Commission} et al.}{2021}
+{{European Commission}; {Directorate-General for Research {and} Innovation};
+  BREQUE, M.; NUL, L. D.; PETRIDIS, A. \emph{Industry 5.0 – Towards a
+  sustainable, human-centric and resilient European industry}. [S.l.]:
+  Publications Office of the European Union, 2021.}
+
+\bibitem[{GRAND VIEW RESEARCH} 2026]{grandviewresearch2026}
+\abntrefinfo{{GRAND VIEW RESEARCH}}{{GRAND VIEW RESEARCH}}{2026}
+{{GRAND VIEW RESEARCH}. \emph{Automated Guided Vehicle Market Size, Share \&
+  Trends Analysis Report...} San Francisco: Grand View Research, 2026.
+Dispon{\'\i}vel em: \url{https://grandviewresearch.com}. Acesso em: 12 out.
+  2026.}
+
+\bibitem[Harzing 2007]{harzing2007publish}
+\abntrefinfo{Harzing}{HARZING}{2007}
+{HARZING, A.-W. \emph{Publish or Perish}. 2007.
+Dispon{\'\i}vel em: \url{https://harzing.com/resources/publish-or-perish}.}
+
+\bibitem[Katona, Neamah e Korondi 2024]{katona2024}
+\abntrefinfo{Katona, Neamah e Korondi}{KATONA; NEAMAH; KORONDI}{2024}
+{KATONA, K.; NEAMAH, H.~A.; KORONDI, P. Obstacle avoidance and path planning
+  methods for autonomous navigation of mobile robot.
+\emph{Sensors}, v.~24, n.~11, 2024.
+ISSN 1424-8220.
+Dispon{\'\i}vel em: \url{https://www.mdpi.com/1424-8220/24/11/3573}.}
+
+\bibitem[Parsifal 2026]{parsifal2026}
+\abntrefinfo{Parsifal}{PARSIFAL}{2026}
+{PARSIFAL. \emph{Parsifal - Perform Systematic Literature Reviews}. 2026.
+Accessed: 2026-02-12.
+Dispon{\'\i}vel em: \url{https://parsif.al/}.}
+
+\bibitem[Thyl{\'e}n 2025]{thylen2025design}
+\abntrefinfo{Thyl{\'e}n}{THYL{\'E}N}{2025}
+{THYL{\'E}N, N. \emph{Design of Automated Guided Vehicle Systems Considering
+  the Human, Technical, and Work Organisational Subsystems}. [S.l.]: Chalmers
+  Tekniska Hogskola (Sweden), 2025.}
+
+\bibitem[Wang et al. 2020]{wang2020}
+\abntrefinfo{Wang et al.}{WANG et al.}{2020}
+{WANG, W.; WU, Y.; JIANG, z.; QI, J. A clutter-resistant slam algorithm for
+  autonomous guided vehicles in dynamic industrial environment.
+\emph{IEEE Access}, PP, p.~1--1, 06 2020.}
+
+\bibitem[Xin et al. 2023]{xin2023modelpredic}
+\abntrefinfo{Xin et al.}{XIN et al.}{2023}
+{XIN, J.; WU, X.; D'ARIANO, A.; NEGENBORN, R.; ZHANG, F. Model predictive path
+  planning of agvs: Mixed logical dynamical formulation and distributed
+  coordination.
+\emph{IEEE Transactions on Intelligent Transportation Systems}, PP, 03 2023.}
+
+\bibitem[Zhang e Fu 2026]{zhangFu2026}
+\abntrefinfo{Zhang e Fu}{ZHANG; FU}{2026}
+{ZHANG, J.; FU, W. An integrated framework for obstacle avoidance path planning
+  and tracking of autonomous vehicles considering risk potential fields.
+\emph{Robot. Auton. Syst.}, North-Holland Publishing Co., NLD, v.~194, n.~C,
+  jan. 2026.
+ISSN 0921-8890.
+Dispon{\'\i}vel em: \url{https://doi.org/10.1016/j.robot.2025.105153}.}
+
+\bibitem[Zhang et al. 2024]{zhangCai2024}
+\abntrefinfo{Zhang et al.}{ZHANG et al.}{2024}
+{ZHANG, L.; CAI, Z.; YAN, Y.; YANG, C.; HU, Y. Multi-agent policy
+  learning-based path planning for autonomous mobile robots.
+\emph{Eng. Appl. Artif. Intell.}, Pergamon Press, Inc., USA, v.~129, n.~C, mar.
+  2024.
+ISSN 0952-1976.
+Dispon{\'\i}vel em: \url{https://doi.org/10.1016/j.engappai.2023.107631}.}
+
+\end{thebibliography}

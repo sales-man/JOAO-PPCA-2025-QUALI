@@ -1,0 +1,379 @@
+\documentclass{beamer}
+
+%%%%%%%% tema e cor %%%%%%%%
+\mode<presentation> {
+\usetheme{Madrid}
+%\usecolortheme{albatross}
+}
+
+\setbeamertemplate{headline}{%
+\leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=\paperwidth,ht=2.5ex,dp=1.125ex]{palette quaternary}%
+    \insertsectionnavigationhorizontal{\paperwidth}{}{\hskip0pt plus1filll}
+    \end{beamercolorbox}%
+  }
+}
+\definecolor{OceanBlue}{RGB}{0, 70, 127}
+\definecolor{SkyBlue}{RGB}{100, 180, 255}
+\definecolor{MidnightBlue}{RGB}{25, 25, 112}
+\setbeamercolor{structure}{fg=OceanBlue}
+\setbeamercolor{title}{fg=white,bg=OceanBlue}
+\setbeamercolor{frametitle}{fg=white}
+
+%\usepackage{sbc-template}
+\usepackage{xcolor}
+\usepackage{listings}
+\definecolor{mGreen}{rgb}{0,0.6,0}
+\definecolor{mGray}{rgb}{0.5,0.5,0.5}
+\definecolor{mPurple}{rgb}{0.58,0,0.82}
+\definecolor{backgroundColour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{CStyle}{
+    backgroundcolor=\color{backgroundColour},
+    commentstyle=\color{mGreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{mGray},
+    stringstyle=\color{mPurple},
+    basicstyle=\footnotesize\ttfamily,
+    breakatwhitespace=false,
+    breaklines=true,
+    captionpos=b,
+    keepspaces=true,
+    numbers=left,
+    numbersep=5pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=2,
+    language=C
+}
+
+\usepackage{booktabs}
+
+
+% Pacotes
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{colortbl}
+
+% Informações do trabalho
+\title[Veículos Autónomos Guiados]{Pesquisa e Desenvolvimento em Veículos Autónomos Guiados e Robôs Móveis Autônomos: Uma Revisão Sistemática de Literatura}
+
+\author[jvbrigida@gmail.com ]{\textbf{João Vítor Santa Brígida da Silva} \and \textbf{Marcos Amaris}}
+\institute[UFPA-PPCA-NDAE]{Federal University of Pará \\ Graduate Program in  Applied Computing - PPCA\\
+Center for Amazonian Development in Engineering - NDAE
+}
+\date{31 de Março, 2026}
+
+
+\titlegraphic{
+    \vspace{-.75cm}
+   \includegraphics[width=1.75cm]{images/Ufpa_resized.png}\hspace*{.1cm}
+   \includegraphics[width=2.25cm]{images/Logo_NDAE.png}\hspace*{.1cm}
+   \includegraphics[width=1.75cm]{images/Logo-PPCA.png}}
+   
+% \beamerdefaultoverlayspecification{<+->}
+% \setbeamercovered{transparent}
+
+% \AtBeginSection[]
+% {
+%   \begin{frame}<beamer>
+%     \frametitle{Summary}
+%     \tableofcontents[currentsection, hideallsubsections]
+%   \end{frame}
+% }
+
+% Documento
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+% Sumário
+\begin{frame}{Summary}
+  \tableofcontents[hideallsubsections]
+\end{frame}
+
+\section{Introdução}\label{sec:intro}
+
+\frame{
+\frametitle{Introdução}
+
+\begin{itemize}
+    \item \textbf{AGVs}, \textbf{AMRs} e a Indústria 4.0
+    \item Sensores, Controle, Planejamento de Rotas e Inteligencia Artificial
+\end{itemize}
+%RECOMENDO UMA FIGURA DE NUVEM DE PALAVRAS
+%\includegraphics[width=2.25cm]{images/Logo_NDAE.png}\hspace*{.1cm}
+\includegraphics[width=7.75cm]{images/nuvem_palavras.png}\centering
+}
+
+
+\subsection{Motivação e Contexto}
+\label{subsec:contexto}
+
+\frame{
+\frametitle{Motivação e Contexto}
+\begin{itemize}
+    \item A análise apresentada aqui não apenas lista as tecnologias, mas busca responder a perguntas importantes sobre o futuro do setor, como as principais tendências, tecnologias e desafios identificados nas publicações acadêmicas bem como os tipos de tecnologias (sensores, algoritmos de controle, sistemas de navegação, inteligência artificial, etc.) são mais empregados nas aplicações de veículos guiados automaticamente.
+\end{itemize} 
+
+
+}
+
+\subsection{Objetivos e Contribuições}\label{subsec:objet-contrib}
+
+
+\frame{
+\frametitle{Objetivos e Contribuições}
+
+
+O presente estudo visa, acima de tudo, traçar as rotas tecnológicas dos AGVs e AMRs por meio de uma investigação quantitativa aprofundada. As principais vantagens deste artigo são:
+\begin{itemize}
+    \item \textbf{Levantamento por Setor}
+    \item \textbf{Taxonomia da Tecnologia}
+    \item \textbf{Estudo de Modelos de IA}
+    \item \textbf{Achar as Tendências Novas}
+\end{itemize}
+}
+
+
+
+
+\section{Metodologia da Pesquisa}
+\label{sec:metodologia}
+
+
+\frame{
+\frametitle{Metodologia da Pesquisa}
+
+\begin{block}{3 três etapas }
+\begin{enumerate}
+    \item Planejamento (criação do protocolo)
+    \item Execução (busca e seleção dos estudos)
+    \item Análise (coleta e organização dos dados). 
+\end{enumerate}
+\end{block}
+\vfill
+  \colorbox{OceanBlue!15}{%
+    \begin{minipage}{\linewidth}
+       \begin{itemize}
+           \item Utilizamos a plataforma online \textit{Parsif.al} para organizar os artigos e gerenciar o protocolo.
+           \item PICOC (População, Intervenção, Comparação, Resultado, Contexto).
+       \end{itemize}
+    \end{minipage}
+    }   
+}
+
+
+
+\subsection{Questões da Pesquisa}\label{subsec:questoes}
+
+\begin{frame}[fragile]
+\frametitle{Questões da Pesquisa e String de Busca}
+
+\begin{itemize}
+    \item \textbf{QP1}: Quais são as principais tendências, tecnologias e desafios identificados nas publicações acadêmicas recentes sobre aplicações de veículos guiados automaticamente em diferentes contextos?
+    \item \textbf{QP2}: Quais tipos de tecnologias (sensores, algoritmos de controle, sistemas de navegação, inteligência artificial, etc.) são mais empregados nas aplicações de veículos guiados automaticamente?
+\end{itemize}
+
+\label{subsec:string}
+
+\small
+\begin{alertblock}{String de Busca}
+\lstset{style=CStyle}
+\begin{lstlisting}[]
+("Autonomous Guided Vehicles Applications" OR "Autonomous Mobile Robot" OR "AMR" OR "Veículos Guiados Automaticamente" OR "AGV" OR "Automated Guided Vehicle" OR "Autonomous Guided Vehicle") AND ("Control Algorithm" OR "Navigation System" OR "Obstacle Avoidance" OR "Path Planning" OR "Simultaneous Localization and Mapping" OR "SLAM") AND ("Cost Reduction" OR "Navigation Accuracy" OR "Optimization" OR "Performance Evaluation")
+\end{lstlisting}    
+
+\end{alertblock}
+\end{frame}
+
+\subsection{Seleção dos Artigos}\label{subsec:sel-artigos}
+
+\frame{
+\frametitle{Seleção dos Artigos}
+
+A busca inicial encontrou 627 artigos. Para a escolha dos artigos foram usados critérios de inclusão e exclusão, que focaram em estudos com aplicação prática ou simulação publicados em português ou inglês.
+}
+
+
+\subsubsection{Critérios de Inclusão}
+
+\frame{
+\frametitle{Critérios de Inclusão}
+
+
+
+\begin{itemize}
+    \item \textbf{CI1}: Artigos disponíveis em texto completo e publicados em periódicos ou eventos científicos.
+    \item \textbf{CI2}: Estudos que apresentem análises de desempenho, controle, sensores ou algoritmos aplicados a AGVs.
+    \item \textbf{CI3}: Publicações acadêmicas que abordem aplicações práticas ou simulações de veículos guiados automaticamente.
+    \item \textbf{CI4}: Trabalhos escritos em português ou inglês.
+    \item \textbf{CI5}: Publicação entre 2018 a 2025.
+\end{itemize}
+}
+
+\subsubsection{Critérios de Exclusão}
+
+\frame{
+\frametitle{Critérios de Exclusão}
+
+
+
+\begin{itemize}
+    \item \textbf{CE1}: Estudos puramente teóricos sem aplicação prática ou simulação.
+    \item \textbf{CE2}: Materiais não acadêmicos, como relatórios empresariais e notícias.
+    \item \textbf{CE3}: Trabalhos repetidos, incompletos ou sem acesso ao texto integral.
+\end{itemize}
+}
+
+
+\section{Análise dos Resultados}\label{sec:result}
+
+
+\frame{
+\frametitle{Análise dos Resultados}
+
+Esses artigos foram analisados para coletar informações sobre aplicação, hardware e programas, que foram organizadas em tabelas para a análise apresentada na seção~\ref{sec:result}.
+
+}
+
+
+
+\subsection{Áreas de Aplicação}
+\label{subsec:tipo-aplic}
+
+\frame{
+\frametitle{Áreas de Aplicação}
+
+\begin{table}[htbp]
+\centering
+\caption{Distribuição por Área de Aplicação (N=611)}
+\label{tab:aplicacao}
+\begin{tabular}{lcc}
+    \toprule
+    \textbf{Aplicação} & \textbf{Quantidade} & \textbf{Participação (\%)} \\ \midrule
+    Logística / Armazéns & 248 & 40,6\% \\
+    Industrial (Manufatura) & 164 & 26,8\% \\
+    Urbana / Delivery / Saúde & 89 & 14,6\% \\
+    Agrícola / Construção / Off-road & 42 & 6,9\% \\
+    Teoria Pura / Modelagem & 68 & 11,1\% \\
+    \midrule
+    \textbf{Total} & \textbf{611} & \textbf{100\%} \\
+    \bottomrule
+\end{tabular}
+\end{table}
+}
+
+\subsection{Percepção e Sensores}\label{subsec:sensores}
+
+\frame{
+\frametitle{Percepção e Sensores}
+\begin{table}[htbp]
+\centering
+\caption{\label{tab:sensores}Frequência de Sensores e Contextos de Uso}
+\scalebox{.8}{\begin{tabular}{lcc}
+    \toprule
+    \textbf{Sensores} & \textbf{Qtde} & \textbf{Contexto de Uso} \\
+    \midrule
+    LiDAR (2D/3D) & 342 & Mapeamento e segurança volumétrica. \\
+    Visão (RGB-D / IA) & 238 & Navegação semântica e leitura de sinais. \\
+    Fusão Multisensorial & 215 & Redundância em ambientes com poeira/nevoeiro. \\
+    Ultrassom / UWB / RF & 84 & Localização em ambientes \textit{GPS-denied}. \\
+    Outros / Não Inf. & 35 & Foco em protocolos de comunicação (V2X). \\
+\end{tabular}}
+\end{table}
+}
+
+\subsection{Algoritmos de Controle e Navegação}\label{subsec:algoritmos}
+
+\frame{
+\frametitle{Algoritmos de Controle e Navegação}
+
+\begin{table}[htbp]
+\centering
+\caption{\label{tab:algoritmos}Abordagens de Controle e Navegação}
+\scalebox{.8}{\begin{tabular}{lcc}
+    \toprule
+    \textbf{Abordagem} & \textbf{Qtde} & \textbf{Destaque Técnico} \\
+    \midrule
+    SLAM (Híbrido) & 228 & Tendência para \textit{Lifelong SLAM} (Longo Prazo). \\
+    Controle Preditivo (MPC) & 124 & Otimização com restrições dinâmicas. \\
+    Path Planning (A*, RRT) & 132 & Busca rápida em grandes grafos. \\
+    Otimização de Frota & 98 & Algoritmos de leilão e coordenação. \\
+    Controle Clássico / Outros & 29 & Implementações em hardware de baixo custo. \\
+\end{tabular}}
+\end{table}
+}
+
+
+\subsection{Inteligência Artificial (IA)}
+
+\frame{
+\frametitle{Inteligência Artificial (IA)}
+\begin{table}[htbp]
+\centering
+\caption{Distribuição de Categorias de Inteligência Artificial}
+\label{tab:tabela-ia}
+\scalebox{.8}{\begin{tabular}{lcc}
+    \toprule
+    \textbf{Categoria de IA} & \textbf{Qtde} & \textbf{Aplicação Predominante} \\ \midrule
+    Deep Learning (Percepção) & 118 & Detecção de humanos e intenção. \\
+    Reinforcement Learning & 104 & Auto-ajuste de parâmetros de controle. \\
+    Lógica Fuzzy / Neuro & 68 & Navegação suave em corredores estreitos. \\
+    Sistemas Determinísticos & 321 & Lógica de regras para segurança crítica. \\
+\end{tabular}}
+\end{table}
+}
+
+
+
+\section{Conclusão}
+\label{sec:conclus}
+
+\frame{
+\frametitle{Conclusão}
+\begin{itemize}
+    \item  611 artigos publicados entre 2018 e 2025. 
+
+    \item A análise mostra que a Inteligência Artificial (IA) se tornou central na percepção sensorial e tomada de decisão em cerca de 45\% das publicações recentes. 
+
+    \item Os dados mostram haver uma tendência que a robótica móvel avançará com a integração com redes 5G/6G e Computação de Borda (Edge Computing). 
+
+\end{itemize}
+
+}
+
+\frame{
+\frametitle{Referências}
+
+\bibliographystyle{sbc}
+\bibliography{references.bib}
+
+
+\phantom{\cite{harzing2007publish}}
+\phantom{\cite{parsifal2026}}
+\phantom{\cite{cai2023}}
+\phantom{\cite{katona2024}}
+\phantom{\cite{wang2020}}
+\phantom{\cite{xin2023modelpredic}}
+\phantom{\cite{zhangFu2026}}
+\phantom{\cite{zhangCai2024}}
+
+}
+
+\frame{
+\centering
+OBRIGADO PELA ATENÇÃO!
+}
+
+\end{document}
