@@ -1,0 +1,64 @@
+\section{Metodologia da Pesquisa}
+\label{sec:metodologia}
+
+Para realizar este estudo, adotamos a Revisão Sistemática da Literatura (RSL) como método principal. O trabalho foi dividido em três etapas importantes: planejamento (criação do protocolo), execução (busca e seleção dos estudos) e análise (coleta e organização dos dados). Utilizamos a plataforma online \textit{Parsif.al} para organizar os artigos e gerenciar o protocolo.
+
+\subsection{Planejamento e o Modelo Picoc}
+\label{subsec:planejamento}
+A estrutura da pesquisa foi estabelecida usando o modelo PICOC (População, Intervenção, Comparação, Resultado, Contexto). Focando em populações de AGVs/AMRs e intervenções tecnológicas de navegação e controle. Ficando a estrutura organizada da seguinte forma:
+
+\begin{itemize}
+    \item \textbf{População}: Publicações acadêmicas que abordam veículos guiados automaticamente (AGVs e veículos autônomos).
+    \item \textbf{Intervenção}: Desenvolvimento, implementação ou análise de tecnologias aplicadas a veículos guiados automaticamente, como sensores, algoritmos de controle, navegação autônoma e integração com sistemas inteligentes.
+    \item \textbf{Comparação}: Comparação entre diferentes abordagens, tecnologias ou métodos utilizados em aplicações de veículos guiados automaticamente - Ex.: tipos de sensores, estratégias de controle ou ambientes de operação.
+    \item \textbf{Resultado}: Identificação das tendências atuais, desafios técnicos e avanços científicos presentes nas publicações analisadas, bem como as lacunas de pesquisa que indicam oportunidades para novos estudos.
+    \item \textbf{Contexto}: Contexto das aplicações práticas de AGV's, abrangendo setores industriais, logísticos, agrícolas, urbanos ou de transporte inteligente, conforme o escopo das publicações recentes.
+\end{itemize}
+
+
+\subsection{Questões da Pesquisa}
+\label{subsec:questoes}
+
+Com base no modelo PICOC, as questões de pesquisa buscaram identificar tecnologias predominantes (sensores, algoritmos, IA) e desafios em diferentes contextos, para orientar a coleta de dados. Sendo elas:
+
+\begin{itemize}
+\item \textbf{QP1}: Quais são as principais tendências, tecnologias e desafios identificados nas publicações acadêmicas recentes sobre aplicações de veículos guiados automaticamente em diferentes contextos?
+\item \textbf{QP2}: Quais tipos de tecnologias (sensores, algoritmos de controle, sistemas de navegação, inteligência artificial, etc.) são mais empregados nas aplicações de veículos guiados automaticamente?
+\end{itemize}
+
+\subsection{String e repositórios de Busca}
+\label{subsec:string}
+As buscas foram feitas em dois dos maiores bancos de dados de artigos técnicos e científicos: Scopus (Elsevier) e CrossRef, utilizando o software Publish or Perish. Foram escolhidos artigos publicados entre 2018 e 2025 para analisar as tecnologias mais novas (como a integração do 5G e o SLAM de longo prazo). A \textit{string} de busca integrou termos como "\textit{Autonomous Mobile Robot}", "SLAM" e "\textit{Optimization}", combinando operadores booleanos de junção ("\textit{OR}") e intersecção ("\textit{AND}") para formar os a \textit{string} de busca final, ficando da seguinte forma:
+
+\begin{lstlisting}[language=C++]
+("Autonomous Guided Vehicles Applications" OR "Autonomous Mobile Robot" OR "AMR" OR "Veiculos Guiados Automaticamente" OR "AGV" OR "Automated Guided Vehicle" OR "Autonomous Guided Vehicle")
+
+AND ("Control Algorithm" OR "Navigation System" OR "Obstacle Avoidance" OR "Path Planning" OR "Simultaneous Localization and Mapping" OR "SLAM") 
+
+AND ("Cost Reduction" OR "Navigation Accuracy" OR "Optimization" OR "Performance Evaluation")
+\end{lstlisting} %\label{quadro: String de busca.}
+
+ Vale ressaltar que na data das buscas o software Publish or Perish apresentava erro ao realizar busca em determinados repositórios (como por exemplo Google Scholar e Web of Science), e o repositório Crossref não aceita o operador booleano 'AND' em sua ~\textit{string} de busca.
+
+\subsection{Seleção dos Artigos}
+\label{subsec:sel-artigos}
+A busca inicial encontrou 627 artigos. Para a escolha dos artigos foram usados critérios de inclusão e exclusão, que focaram em estudos com aplicação prática ou simulação publicados em português ou inglês.
+
+\subsubsection{Critérios de Inclusão}
+\begin{itemize}
+    \item \textbf{CI1}: Artigos disponíveis em texto completo e publicados em periódicos ou eventos científicos.
+    \item \textbf{CI2}: Estudos que apresentem análises de desempenho, controle, sensores ou algoritmos aplicados a AGVs.
+    \item \textbf{CI3}: Publicações acadêmicas que abordem aplicações práticas ou simulações de veículos guiados automaticamente.
+    \item \textbf{CI4}: Trabalhos escritos em português ou inglês.
+    \item \textbf{CI5}: Publicação entre 2018 a 2025.
+\end{itemize}
+
+
+\subsubsection{Critérios de Exclusão}
+\begin{itemize}
+    \item \textbf{CE1}: Estudos puramente teóricos sem aplicação prática ou simulação.
+    \item \textbf{CE2}: Materiais não acadêmicos, como relatórios empresariais e notícias.
+    \item \textbf{CE3}: Trabalhos repetidos, incompletos ou sem acesso ao texto integral.
+\end{itemize}
+
+Depois de aplicar os critérios e remover os artigos repetidos que não foram encontrados automaticamente, ficaram 611 artigos únicos. Esses artigos foram analisados para coletar informações sobre aplicação, hardware e programas, que foram organizadas em tabelas para a análise apresentada na seção~\ref{sec:result}.

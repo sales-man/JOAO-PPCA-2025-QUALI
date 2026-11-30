@@ -1,0 +1,48 @@
+\begin{thebibliography}{}
+
+\bibitem[Cai et~al. 2023]{cai2023}
+Cai, Z., Liu, J., Chi, W., and Zhang, B. (2023).
+\newblock A low-cost and robust multi-sensor data fusion scheme for
+  heterogeneous multi-robot cooperative positioning in indoor environments.
+\newblock {\em Remote Sensing}, 15:5584.
+
+\bibitem[Harzing 2007]{harzing2007publish}
+Harzing, A.-W. (2007).
+\newblock Publish or perish.
+
+\bibitem[Katona et~al. 2024]{katona2024}
+Katona, K., Neamah, H.~A., and Korondi, P. (2024).
+\newblock Obstacle avoidance and path planning methods for autonomous
+  navigation of mobile robot.
+\newblock {\em Sensors}, 24(11).
+
+\bibitem[Parsifal 2026]{parsifal2026}
+Parsifal (2026).
+\newblock Parsifal - perform systematic literature reviews.
+\newblock Accessed: 2026-02-12.
+
+\bibitem[Wang et~al. 2020]{wang2020}
+Wang, W., Wu, Y., jiang, z., and Qi, J. (2020).
+\newblock A clutter-resistant slam algorithm for autonomous guided vehicles in
+  dynamic industrial environment.
+\newblock {\em IEEE Access}, PP:1--1.
+
+\bibitem[Xin et~al. 2023]{xin2023modelpredic}
+Xin, J., Wu, X., D'Ariano, A., Negenborn, R., and Zhang, F. (2023).
+\newblock Model predictive path planning of agvs: Mixed logical dynamical
+  formulation and distributed coordination.
+\newblock {\em IEEE Transactions on Intelligent Transportation Systems}, PP.
+
+\bibitem[Zhang and Fu 2026]{zhangFu2026}
+Zhang, J. and Fu, W. (2026).
+\newblock An integrated framework for obstacle avoidance path planning and
+  tracking of autonomous vehicles considering risk potential fields.
+\newblock {\em Robot. Auton. Syst.}, 194(C).
+
+\bibitem[Zhang et~al. 2024]{zhangCai2024}
+Zhang, L., Cai, Z., Yan, Y., Yang, C., and Hu, Y. (2024).
+\newblock Multi-agent policy learning-based path planning for autonomous mobile
+  robots.
+\newblock {\em Eng. Appl. Artif. Intell.}, 129(C).
+
+\end{thebibliography}

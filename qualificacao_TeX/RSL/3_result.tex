@@ -1,0 +1,95 @@
+\section{Análise dos Resultados}
+\label{sec:result}
+Esta seção apresenta os resultados detalhados obtidos após a análise dos dados extraídos dos 611 artigos selecionados. A análise foi organizada em torno de quatro temas principais: as áreas de aplicação, as tecnologias de sensores utilizadas, os algoritmos de navegação empregados e a influência da Inteligência Artificial.
+
+\subsection{Áreas de Aplicação}
+\label{subsec:tipo-aplic}
+
+A distribuição dos artigos por área de aplicação detalhados na Tabela~\ref{tab:aplicacao} demonstra que o setor de Logística e Armazenagem permanece soberano, se mantendo como o principal foco de pesquisa, representando 40,6\% do total (248 artigos). Este número indica a consolidação de soluções para espaços controlados. No entanto, a versatilidade dos AGVs em ambientes menos estruturados demonstra uma expansão em crescimento em setores como Agricultura e Construção Civil (6,9\%), onde, segundo \cite{xin2023modelpredic}, a complexidade do terreno e a presença de obstáculos variáveis exigem maior robustez dos sistemas.
+Os trabalhos que mencionam aplicabilidade em ambientes urbanos e ambientes não estruturados (14,6\%) cresceram no período entre 2022 a 2025, indício de aumento da procura por soluções independentes que funcionem bem em situações instáveis, difíceis e inesperadas, a exemplo do transporte urbano e da robótica para transporte e entregas.
+
+\begin{table}[htbp]
+\centering
+\caption{Distribuição por Área de Aplicação (N=611)}
+\label{tab:aplicacao}
+\begin{tabular}{lcc}
+    \toprule
+    \textbf{Aplicação} & \textbf{Quantidade} & \textbf{Participação (\%)} \\ \midrule
+    Logística / Armazéns & 248 & 40,6\% \\
+    Industrial (Manufatura) & 164 & 26,8\% \\
+    Urbana / Delivery / Saúde & 89 & 14,6\% \\
+    Agrícola / Construção / Off-road & 42 & 6,9\% \\
+    Teoria Pura / Modelagem & 68 & 11,1\% \\
+    \midrule
+    \textbf{Total} & \textbf{611} & \textbf{100\%} \\
+    \bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Percepção e Sensores}
+\label{subsec:sensores}
+Em relação aos componentes, a análise listada na Tabela~\ref{tab:sensores} destaca a consolidação da "Tríade de Autonomia": a combinação de LiDAR (342 menções), Visão Computacional (238) e IMU. O LiDAR permanece como o principal sensor para garantir a segurança e o mapeamento de alta precisão.
+A utilização de mais de um tipo de sensor (Fusão Multissensorial) ocorre em 215 artigos, mostrando que combinação de dados de múltiplos sensores é destacado em \cite{cai2023} como o principal modo de assegurar a redundância crucial em cenários industriais complexos, como ambientes em que ocorram interferência de poeira ou névoa no processamento dos sinais dos sensores. Essa abordagem atenua as fraquezas de sensores isolados, como LiDAR e Visão Computacional, garantindo a operação continua, delineando espaço para sistemas mais dinâmicos com multiplos robôs, como tratado em \cite{katona2024}. Além disso, a ascensão de tecnologias de radiofrequência, como UWB e 5G (84 menções), aponta para a busca por localização precisa em ambientes internos sem GPS e comunicação V2X (Vehicle-to-Everything).
+
+
+\begin{table}[htbp]
+\centering
+\caption{\label{tab:sensores}Frequência de Sensores e Contextos de Uso}
+\begin{tabular}{lcc}
+    \toprule
+    \textbf{Sensores} & \textbf{Qtde} & \textbf{Contexto de Uso} \\
+    \midrule
+    LiDAR (2D/3D) & 342 & Mapeamento e segurança volumétrica. \\
+    Visão (RGB-D / IA) & 238 & Navegação semântica e leitura de sinais. \\
+    Fusão Multisensorial & 215 & Redundância em ambientes com poeira/nevoeiro. \\
+    Ultrassom / UWB / RF & 84 & Localização em ambientes \textit{GPS-denied}. \\
+    Outros / Não Inf. & 35 & Foco em protocolos de comunicação (V2X). \\
+\end{tabular}
+\end{table}
+
+\subsection{Algoritmos de Controle e Navegação}
+
+Há uma predominância de algoritmos de percepção que mapeiam e tratam ambientes não estruturados em tempo real, com destaque para o SLAM e abordagens preditivas (Tabela~\ref{tab:algoritmos}).
+Algoritmos de SLAM dão mais versatilidade e autonomia para lidar com o ambiente aos AGV (veículo guiado) mudando seu modelo conceitual para AMR (robô autônomo)\cite{wang2020}. Sendo o foco principal do SLAM a atualização contínua de mapas em ambientes sujeitos a mudanças frequentes.
+O Controle Preditivo Baseado em Modelo (MPC) é a técnica preferida para assegurar trajetórias suaves e eficientes em termos de energia, respeitando restrições dinâmicas. Enquanto algoritmos de busca clássicos como A* e RRT permanecem como a base para o planejamento de rotas gerais, muitas vezes integrados em sistemas híbridos com planejadores locais reativos.
+Cada uma dessas abordagens assumem funções diferentes na arquitetura de sistemas autônomos. O SLAM ajuda a entender o ambiente e saber onde o robô está, já os algoritmos A* e RRT são usados para planejamento de rota, e o MPC cuida para que o sistema se mova de forma controlada. Por isso, os estudos geralmente juntam tudo isso em etapas que se completam.
+
+\begin{table}[htbp]
+\centering
+\caption{Abordagens de Controle e Navegação}
+\label{tab:algoritmos}
+\begin{tabular}{lcc}
+    \toprule
+    \textbf{Abordagem} & \textbf{Qtde} & \textbf{Destaque Técnico} \\
+    \midrule
+    SLAM (Híbrido) & 228 & Tendência para \textit{Lifelong SLAM} (Longo Prazo). \\
+    Controle Preditivo (MPC) & 124 & Otimização com restrições dinâmicas. \\
+    Path Planning (A*, RRT) & 132 & Busca rápida em grandes grafos. \\
+    Otimização de Frota & 98 & Algoritmos de leilão e coordenação. \\
+    Controle Clássico / Outros & 29 & Implementações em hardware de baixo custo. \\
+\end{tabular}
+\end{table}
+
+\subsection{Inteligência Artificial (IA)}
+
+A Inteligência Artificial (IA) deixou de ser apenas um recurso adicional e passou a ser o núcleo da percepção e tomada de decisão, cerca de 45\% das publicações recentes, conforme Tabela~\ref{tab:tabela-ia}, aplicam métodos de aprendizado de máquina no núcleo de seus sistemas.
+O Deep Learning (118 artigos) lidera a camada de percepção, sendo utilizado para a segmentação semântica e identificação da intenção de pedestres. Já o Aprendizado por Reforço (RL), presente em 104 trabalhos, surge como uma alternativa promissora para o controle completo, permitindo que o robô aprenda manobras complexas através de simulações detalhadas.
+No entanto, vale ressaltar que os Sistemas Determinísticos baseados em regras (321 artigos) ainda predominam, especialmente em camadas de segurança crítica, onde a previsibilidade do comportamento do veículo é uma exigência regulatória rigorosa.
+Ao empregar a Inteligência Artificial, sobretudo por meio de modelos de Deep Learning para percepção sensorial \cite{zhangFu2026} e algoritmos de aprendizado para planejamento adaptativo \cite{zhangCai2024}, gera uma melhora na independência dos AGVs em cenários de logística. Tal progresso viabiliza que os sistemas robóticos superem as restrições dos tradicionais AGVs, atingindo os patamares mais altos de autonomia e operação requeridos pelas recentes diretrizes da indústria 4.0
+
+\begin{table}[htbp]
+\centering
+\caption{Distribuição de Categorias de Inteligência Artificial}
+\label{tab:tabela-ia}
+\begin{tabular}{lcc}
+    \toprule
+    \textbf{Categoria de IA} & \textbf{Qtde} & \textbf{Aplicação Predominante} \\ \midrule
+    Deep Learning (Percepção) & 118 & Detecção de humanos e intenção. \\
+    Reinforcement Learning & 104 & Auto-ajuste de parâmetros de controle. \\
+    Lógica Fuzzy / Neuro & 68 & Navegação suave em corredores estreitos. \\
+    Sistemas Determinísticos & 321 & Lógica de regras para segurança crítica. \\
+\end{tabular}
+\end{table}
+
+
+

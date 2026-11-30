@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.12)  8 NOV 2026 20:00
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.12)  30 NOV 2026 11:42
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -834,9 +834,8 @@ Writing index file __main-qualificacao.idx
 (__main-qualificacao.aux
 Package babel Info: 'brazil' activates 'portuges' shorthands.
 (babel)             Reported on input line 13.
- (qualificacao/cap1/intro.aux)
-(qualificacao/cap2/ref-teorico.aux) (qualificacao/cap3/rsl.aux)
-(qualificacao/cap4/metodologia.aux) (qualificacao/cap5/crono-result.aux))
+ (cap1/intro.aux) (cap2/ref-teorico.aux) (cap3/rsl.aux) (cap4/metodologia.aux) 
+(cap5/crono-result.aux))
 \openout1 = `__main-qualificacao.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 200.
@@ -1010,9 +1009,9 @@ fonts/enc/dvips/lm/lm-mathit.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm
 (__main-qualificacao.toc [13
 
 ]) [14]
-\openout2 = `qualificacao/cap1/intro.aux'.
+\openout2 = `cap1/intro.aux'.
 
- (qualificacao/cap1/intro.tex
+ (cap1/intro.tex
 Cap\'{\i }tulo 1.
 [15
 
@@ -1024,10 +1023,9 @@ LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 5
  (C:\Program Files\MiKTeX\tex/latex/lm\ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )) [19{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}]
-\openout2 = `qualificacao/cap2/ref-teorico.aux'.
+\openout2 = `cap2/ref-teorico.aux'.
 
-
-(qualificacao/cap2/ref-teorico.tex
+ (cap2/ref-teorico.tex
 Cap\'{\i }tulo 2.
 
 Overfull \hbox (4.25366pt too wide) in paragraph at lines 8--9
@@ -1035,22 +1033,20 @@ Overfull \hbox (4.25366pt too wide) in paragraph at lines 8--9
 ma-ção da lo-gís-tica in-terna, destacam-
  []
 
-<qualificacao/cap2/ref/agv1953.jpg, id=255, 301.125pt x 301.125pt>
-File: qualificacao/cap2/ref/agv1953.jpg Graphic file (type jpg)
-<use qualificacao/cap2/ref/agv1953.jpg>
-Package pdftex.def Info: qualificacao/cap2/ref/agv1953.jpg  used on input line 
-12.
+<cap2/ref/agv1953.jpg, id=255, 301.125pt x 301.125pt>
+File: cap2/ref/agv1953.jpg Graphic file (type jpg)
+<use cap2/ref/agv1953.jpg>
+Package pdftex.def Info: cap2/ref/agv1953.jpg  used on input line 12.
 (pdftex.def)             Requested size: 227.5pt x 227.5111pt.
 [20
 
 
 
 
- <./qualificacao/cap2/ref/agv1953.jpg>] [21] [22] [23] [24]) [25]
-\openout2 = `qualificacao/cap3/rsl.aux'.
+ <./cap2/ref/agv1953.jpg>] [21] [22] [23] [24]) [25]
+\openout2 = `cap3/rsl.aux'.
 
-
-(qualificacao/cap3/rsl.tex
+ (cap3/rsl.tex
 Cap\'{\i }tulo 3.
 (RSL/1_intro.tex [26
 
@@ -1079,9 +1075,9 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
  [29]) (RSL/3_result.tex
 [30] [31]) (RSL/4_conclus.tex [32])) [33]
-\openout2 = `qualificacao/cap4/metodologia.aux'.
+\openout2 = `cap4/metodologia.aux'.
 
- (qualificacao/cap4/metodologia.tex
+ (cap4/metodologia.tex
 Cap\'{\i }tulo 4.
 [34
 
@@ -1089,28 +1085,27 @@ Cap\'{\i }tulo 4.
 
 
 ]
-<qualificacao/cap4/EstruturaGeral.png, id=389, 497.86pt x 509.905pt>
-File: qualificacao/cap4/EstruturaGeral.png Graphic file (type png)
-<use qualificacao/cap4/EstruturaGeral.png>
-Package pdftex.def Info: qualificacao/cap4/EstruturaGeral.png  used on input li
-ne 44.
+<cap4/EstruturaGeral.png, id=389, 497.86pt x 509.905pt>
+File: cap4/EstruturaGeral.png Graphic file (type png)
+<use cap4/EstruturaGeral.png>
+Package pdftex.def Info: cap4/EstruturaGeral.png  used on input line 44.
 (pdftex.def)             Requested size: 341.25pt x 349.51624pt.
  [35]
-<qualificacao/cap4/chassi.jpeg, id=394, 963.6pt x 1284.8pt>
-File: qualificacao/cap4/chassi.jpeg Graphic file (type jpg)
-<use qualificacao/cap4/chassi.jpeg>
-Package pdftex.def Info: qualificacao/cap4/chassi.jpeg  used on input line 58.
+<cap4/chassi.jpeg, id=394, 963.6pt x 1284.8pt>
+File: cap4/chassi.jpeg Graphic file (type jpg)
+<use cap4/chassi.jpeg>
+Package pdftex.def Info: cap4/chassi.jpeg  used on input line 58.
 (pdftex.def)             Requested size: 227.5pt x 303.31996pt.
- [36 <./qualificacao/cap4/EstruturaGeral.png>]) [37 <./qualificacao/cap4/chassi
-.jpeg>]
-\openout2 = `qualificacao/cap5/crono-result.aux'.
+ [36 <./cap4/EstruturaGeral.png>]) [37 <./cap4/chassi.jpeg>]
+\openout2 = `cap5/crono-result.aux'.
 
- (qualificacao/cap5/crono-result.tex
+
+(cap5/crono-result.tex
 Cap\'{\i }tulo 5.
-<qualificacao/cap5/crono.png, id=405, 1078.0275pt x 581.17125pt>
-File: qualificacao/cap5/crono.png Graphic file (type png)
-<use qualificacao/cap5/crono.png>
-Package pdftex.def Info: qualificacao/cap5/crono.png  used on input line 9.
+<cap5/crono.png, id=405, 1078.0275pt x 581.17125pt>
+File: cap5/crono.png Graphic file (type png)
+<use cap5/crono.png>
+Package pdftex.def Info: cap5/crono.png  used on input line 9.
 (pdftex.def)             Requested size: 477.75139pt x 257.56067pt.
 
 Overfull \hbox (22.75139pt too wide) in paragraph at lines 9--10
@@ -1122,8 +1117,7 @@ Overfull \hbox (22.75139pt too wide) in paragraph at lines 9--10
 
 
 
- <./qualificacao/cap5/crono.png>] (__main-qualificacao.bbl
-(__main-qualificacao.brf)
+ <./cap5/crono.png>] (__main-qualificacao.bbl (__main-qualificacao.brf)
 \tf@brf=\write5
 \openout5 = `__main-qualificacao.brf'.
 
@@ -1146,9 +1140,8 @@ bibitemlist
 \tf@toc=\write9
 \openout9 = `__main-qualificacao.toc'.
 
- (__main-qualificacao.aux (qualificacao/cap1/intro.aux)
-(qualificacao/cap2/ref-teorico.aux) (qualificacao/cap3/rsl.aux)
-(qualificacao/cap4/metodologia.aux) (qualificacao/cap5/crono-result.aux))
+ (__main-qualificacao.aux (cap1/intro.aux) (cap2/ref-teorico.aux)
+(cap3/rsl.aux) (cap4/metodologia.aux) (cap5/crono-result.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -1158,12 +1151,12 @@ Package rerunfilecheck Info: File `__main-qualificacao.brf' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  21010 strings out of 467871
- 341987 string characters out of 5428442
- 1190238 words of memory out of 5000000
+ 341073 string characters out of 5428442
+ 1189952 words of memory out of 5000000
  49202 multiletter control sequences out of 15000+600000
  694004 words of font info for 166 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,13n,107p,1113b,1274s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,13n,107p,1100b,1274s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Program Files/M
 iKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Program Files/MiKTeX/fonts/type1/pub
 lic/lm/lmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/P
