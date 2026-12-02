@@ -65,6 +65,25 @@ Dispon{\'\i}vel em: \url{https://www.mdpi.com/1424-8220/24/11/3573}.}
 Accessed: 2026-02-12.
 Dispon{\'\i}vel em: \url{https://parsif.al/}.}
 
+\bibitem[{Raspberry Pi Foundation} 2024]{site-rpi}
+\abntrefinfo{{Raspberry Pi Foundation}}{{Raspberry Pi Foundation}}{2024}
+{{Raspberry Pi Foundation}. \emph{About us}. 2024.
+Disponível em: \url{https://raspberrypi.org}. Acesso em: 01 dez. 2026.
+Dispon{\'\i}vel em: \url{https://raspberrypi.org}. Acesso em: 01 dez. 2026.}
+
+\bibitem[{Raspberry Pi Ltd} 2018]{manual-rpi3}
+\abntrefinfo{{Raspberry Pi Ltd}}{{Raspberry Pi Ltd}}{2018}
+{{Raspberry Pi Ltd}. \emph{Raspberry Pi 3 Model B+ Datasheet}.
+[S.l.], 2018. Disponível em: \url{https://raspberrypi.com}. Acesso em: 01 dez.
+  2026. Dispon{\'\i}vel em: \url{https://raspberrypi.com}. Acesso em: 01 dez.
+  2026.}
+
+\bibitem[{Raspberry Pi Ltd} 2024]{documentacao-rpi}
+\abntrefinfo{{Raspberry Pi Ltd}}{{Raspberry Pi Ltd}}{2024}
+{{Raspberry Pi Ltd}. \emph{Raspberry Pi Documentation}. 2024.
+Disponível em: \url{https://raspberrypi.com}. Acesso em: 01 dez. 2026.
+Dispon{\'\i}vel em: \url{https://raspberrypi.com}. Acesso em: 01 dez. 2026.}
+
 \bibitem[Thyl{\'e}n 2025]{thylen2025design}
 \abntrefinfo{Thyl{\'e}n}{THYL{\'E}N}{2025}
 {THYL{\'E}N, N. \emph{Design of Automated Guided Vehicle Systems Considering
