@@ -44,10 +44,6 @@
 \contentsline {section}{\numberline {4.2}Visão Geral da Pesquisa}{36}{section.4.2}%
 \contentsline {section}{\numberline {4.3}Modelagem do Problema}{36}{section.4.3}%
 \contentsline {section}{\numberline {4.4}Desenvolvimento do Artefato Experimental}{36}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}Estrutura Algorítmica}{38}{subsection.4.4.1}%
-\contentsline {section}{\numberline {4.5}Planejamento Experimental}{38}{section.4.5}%
-\contentsline {section}{\numberline {4.6}Procedimentos Experimentais}{38}{section.4.6}%
-\contentsline {section}{\numberline {4.7}Coleta de Dados e Métodos de Análise de Dados}{38}{section.4.7}%
 \setlength {\cftchapterindent }{0em} \setlength {\cftchapternumwidth }{\cftlastnumwidth }
 \contentsline {chapter}{\chapternumberline {5}\MakeTextUppercase []{Cronograma e Resultados Parciais}}{39}{chapter.5}%
 \contentsline {section}{\numberline {5.1}Cronograma}{39}{section.5.1}%

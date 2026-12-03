@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.12)  1 DEC 2026 21:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.12)  3 DEC 2026 09:26
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -857,24 +857,324 @@ LaTeX Font Info:    ... okay on input line 200.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 200.
 LaTeX Font Info:    ... okay on input line 200.
 Package hyperref Info: Link coloring ON on input line 200.
+\myptabbox=\box62
+\myptabboxwidth=\skip265
 
-! I can't write on file `__main-qualificacao.pdf'.
-(Press Enter to retry, or Control-C to exit; default file extension is `.pdf')
-Please type another file name for output
-! Emergency stop.
+(C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count380
+\scratchdimen=\dimen264
+\scratchbox=\box63
+\nofMPsegments=\count381
+\nofMParguments=\count382
+\everyMPshowfont=\toks32
+\MPscratchCnt=\count383
+\MPscratchDim=\dimen265
+\MPnumerator=\count384
+\makeMPintoPDFobject=\count385
+\everyMPtoPDFconversion=\toks33
+) (C:\Program Files\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Program Files\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+LaTeX Info: Redefining \microtypecontext on input line 200.
+Package microtype Info: Applying patch `item' on input line 200.
+Package microtype Info: Applying patch `toc' on input line 200.
+Package microtype Info: Applying patch `eqnum' on input line 200.
+Package microtype Info: Applying patch `footnote' on input line 200.
+Package microtype Info: Applying patch `verbatim' on input line 200.
+LaTeX Info: Redefining \microtypesetup on input line 200.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+Package microtype Info: Patching command `\showhyphens'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+
+(C:\Program Files\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+\c@lstlisting=\count386
+<images/Ufpa_resized.png, id=3, 280.04625pt x 358.33875pt>
+File: images/Ufpa_resized.png Graphic file (type png)
+<use images/Ufpa_resized.png>
+Package pdftex.def Info: images/Ufpa_resized.png  used on input line 217.
+(pdftex.def)             Requested size: 90.99861pt x 116.43684pt.
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 2
+17.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\t1lmss.fd
+File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmss' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ [1
+
+{C:/Users/JVBri/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Program Fi
+les/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc} <./images/Ufpa_resized.png>]
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 2
+26.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\ot1lmr.fd
+File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 2
+26.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
+226.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\omslmsy.fd
+File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
+226.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\omxlmex.fd
+File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <12> on input line 226.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 226.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 226.
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
 <to be read again> 
-                   \edef 
-l.200 \begin{document}
-                      
-*** (job aborted, file error in nonstop mode)
+                   \relax 
+l.226 
+       [1
 
- 
+
+
+]
+Overfull \hbox (0.24408pt too wide) in paragraph at lines 297--297
+ [][] 
+ []
+
+
+Overfull \hbox (0.24408pt too wide) in paragraph at lines 299--299
+ [][] 
+ []
+
+
+Overfull \hbox (0.24408pt too wide) in paragraph at lines 300--300
+ [][] 
+ []
+
+[2
+
+] [3
+
+] [4
+
+
+] [5
+
+] [6
+
+] [7
+
+] (__main-qualificacao.lof) [8
+
+] (__main-qualificacao.loq) [9
+
+] (__main-qualificacao.lot) [10
+
+] [11
+
+
+] [12
+
+
+{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C:/Program Files/MiKTeX/
+fonts/enc/dvips/lm/lm-mathit.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm
+-mathsy.enc}]
+(__main-qualificacao.toc [13
+
+]) [14]
+\openout2 = `cap1/intro.aux'.
+
+ (cap1/intro.tex
+Cap\'{\i }tulo 1.
+[15
+
+
+
+] [16] [17] [18]
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 5
+6.
+ (C:\Program Files\MiKTeX\tex/latex/lm\ts1lmr.fd
+File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)) [19{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}]
+\openout2 = `cap2/ref-teorico.aux'.
+
+ (cap2/ref-teorico.tex
+Cap\'{\i }tulo 2.
+
+Overfull \hbox (4.25366pt too wide) in paragraph at lines 8--9
+[]\T1/lmr/m/n/12 (-20) Dentre as tec-no-lo-gias mais pro-e-mi-nen-tes na au-to-
+ma-ção da lo-gís-tica in-terna, destacam-
+ []
+
+<cap2/ref/agv1953.jpg, id=247, 301.125pt x 301.125pt>
+File: cap2/ref/agv1953.jpg Graphic file (type jpg)
+<use cap2/ref/agv1953.jpg>
+Package pdftex.def Info: cap2/ref/agv1953.jpg  used on input line 12.
+(pdftex.def)             Requested size: 227.5pt x 227.5111pt.
+[20
+
+
+
+
+ <./cap2/ref/agv1953.jpg>] [21] [22] [23] [24] [25]) [26]
+\openout2 = `cap3/rsl.aux'.
+
+ (cap3/rsl.tex
+Cap\'{\i }tulo 3.
+(RSL/1_intro.tex [27
+
+
+
+
+]) (RSL/2_method.tex [28] [29]
+(C:\Program Files\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 3
+3.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\t1lmtt.fd
+File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ [30]) (RSL/3_result.tex
+[31] [32]) (RSL/4_conclus.tex [33])) [34]
+\openout2 = `cap4/metodologia.aux'.
+
+ (cap4/metodologia.tex
+Cap\'{\i }tulo 4.
+[35
+
+
+
+
+]
+<cap4/EstruturaGeral.png, id=398, 497.86pt x 509.905pt>
+File: cap4/EstruturaGeral.png Graphic file (type png)
+<use cap4/EstruturaGeral.png>
+Package pdftex.def Info: cap4/EstruturaGeral.png  used on input line 44.
+(pdftex.def)             Requested size: 341.25pt x 349.51624pt.
+ [36]
+<cap4/chassi.png, id=404, 722.7pt x 963.6pt>
+File: cap4/chassi.png Graphic file (type png)
+<use cap4/chassi.png>
+Package pdftex.def Info: cap4/chassi.png  used on input line 58.
+(pdftex.def)             Requested size: 227.5pt x 303.32976pt.
+) [37 <./cap4/EstruturaGeral.png>] [38 <./cap4/chassi.png>]
+\openout2 = `cap5/crono-result.aux'.
+
+
+(cap5/crono-result.tex
+Cap\'{\i }tulo 5.
+<cap5/crono.png, id=415, 1078.0275pt x 581.17125pt>
+File: cap5/crono.png Graphic file (type png)
+<use cap5/crono.png>
+Package pdftex.def Info: cap5/crono.png  used on input line 9.
+(pdftex.def)             Requested size: 477.75139pt x 257.56067pt.
+
+Overfull \hbox (22.75139pt too wide) in paragraph at lines 9--10
+ [][] 
+ []
+
+) [39
+
+
+
+
+ <./cap5/crono.png>] (__main-qualificacao.bbl (__main-qualificacao.brf)
+\tf@brf=\write5
+\openout5 = `__main-qualificacao.brf'.
+
+
+bibitemlist
+[40
+
+
+
+]) [41]
+\tf@lof=\write6
+\openout6 = `__main-qualificacao.lof'.
+
+\tf@loq=\write7
+\openout7 = `__main-qualificacao.loq'.
+
+\tf@lot=\write8
+\openout8 = `__main-qualificacao.lot'.
+
+\tf@toc=\write9
+\openout9 = `__main-qualificacao.toc'.
+
+ (__main-qualificacao.aux (cap1/intro.aux) (cap2/ref-teorico.aux)
+(cap3/rsl.aux) (cap4/metodologia.aux) (cap5/crono-result.aux))
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2020/03/25>
+ ***********
+
+
+Package rerunfilecheck Warning: File `__main-qualificacao.brf' has changed.
+(rerunfilecheck)                Rerun to get bibliographical references right.
+
+Package rerunfilecheck Info: Checksums for `__main-qualificacao.brf':
+(rerunfilecheck)             Before: 696DF15673B4DB1B25EBAAE9B6F91051;1893
+(rerunfilecheck)             After:  B2D6775D89560A12678DC7F6119B96C3;1893.
+ ) 
 Here is how much of TeX's memory you used:
- 18785 strings out of 467871
- 303609 string characters out of 5428442
- 888902 words of memory out of 5000000
- 47443 multiletter control sequences out of 15000+600000
- 631318 words of font info for 43 fonts, out of 8000000 for 9000
+ 21029 strings out of 467871
+ 341438 string characters out of 5428442
+ 1190286 words of memory out of 5000000
+ 49221 multiletter control sequences out of 15000+600000
+ 694004 words of font info for 166 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,1n,107p,633b,398s stack positions out of 10000i,1000n,20000p,200000b,200000s
-!  ==> Fatal error occurred, no output PDF file produced!
+ 99i,12n,107p,1100b,1274s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Program Files/M
+iKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Program Files/MiKTeX/fonts/type1/pub
+lic/lm/lmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/P
+rogram Files/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Program Files/MiKTeX/fon
+ts/type1/public/lm/lmri12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lm
+ss10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmss12.pfb><C:/Program 
+Files/MiKTeX/fonts/type1/public/lm/lmss17.pfb><C:/Program Files/MiKTeX/fonts/ty
+pe1/public/lm/lmssbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy1
+0.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt10.pfb>
+Output written on __main-qualificacao.pdf (42 pages, 3758592 bytes).
+PDF statistics:
+ 712 PDF objects out of 1000 (max. 8388607)
+ 145 named destinations out of 1000 (max. 500000)
+ 40354 words of extra memory for PDF output out of 42996 (max. 10000000)
+

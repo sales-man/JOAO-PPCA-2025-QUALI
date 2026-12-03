@@ -1,0 +1,10 @@
+##############################################################################
+##__copy all folder files from local pc to a folder in raspberryPi via ssh__
+##scp -r /deBob/* pi@192.168.0.118:/home/pi/mu_code/deBob/
+##
+##__above command reverse__
+##
+##__    __
+##
+##																		
+##############################################################################

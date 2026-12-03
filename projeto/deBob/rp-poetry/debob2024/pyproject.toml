@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "debob-simtec"
+version = "1"
+description = "teste"
+authors = ["jv"]
+license = "free"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "y"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
