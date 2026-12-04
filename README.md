@@ -1,6 +1,6 @@
-# [Título da Sua Dissertação / Projeto de Qualificação de Mestrado]
+# [Métodos de Controle e Roteamento para AGVs - Estudo Comparativo de Algoritmos Implementados em Protótipo Real / Projeto de Qualificação de Mestrado]
 
-Este repositório contém o material de pesquisa, códigos-fonte, experimentos e documentação textual referentes ao **Exame de Qualificação de Mestrado**, desenvolvido no âmbito do **Programa de Pós-Graduação em Computação Aplicada (PPCA)**, vinculado ao **Núcleo de Desenvolvimento Amazônico em Engenharia (NDAE)**, da **Universidade Federal do Pará (UFPA)**.
+Este repositório contém o material de pesquisa, códigos-fonte, experimentos e documentação textual referentes ao **Exame de Qualificação de Mestrado**, desenvolvido no âmbito do **Programa de Pós-Graduação em Computação Aplicada (PPCA)**, vinculado ao **Núcleo de Desenvolvimento Amazônico em Engenharia (NDAE)**, da **Universidade Federal do Pará (UFPA)**, sob orientação do Prof. Dr. Marcos Tulio Amaris Gonzalez.
 
 A pesquisa investiga **[resumo breve do foco principal, ex: a aplicação de técnicas de Inteligência Computacional e Explicabilidade na detecção de ameaças cibernéticas / ransomware]**, abrangendo desde a fundamentação teórica e engenharia de dados até a validação experimental e análise crítica dos resultados.
 
@@ -21,7 +21,7 @@ Para o exame de qualificação, o escopo contempla:
 
 O documento completo submetido à banca examinadora de qualificação, detalhando a contextualização, justificativa, objetivos, fundamentação teórica, metodologia, resultados preliminares e cronograma para a defesa final, está disponível diretamente no caminho:
 
-👉 `[Insira aqui o link direto para o PDF da sua Qualificação no repositório]`
+👉 `https://github.com/sales-man/JOAO-PPCA-2025-QUALI/blob/main/qualificacao_TeX/__main-qualificacao.pdf`
 
 ---
 
