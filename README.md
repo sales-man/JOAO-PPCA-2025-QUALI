@@ -21,7 +21,7 @@ Para o exame de qualificação, o escopo contempla:
 
 O documento completo submetido à banca examinadora de qualificação, detalhando a contextualização, justificativa, objetivos, fundamentação teórica, metodologia, resultados preliminares e cronograma para a defesa final, está disponível diretamente no caminho:
 
-👉 `https://github.com/sales-man/JOAO-PPCA-2025-QUALI/blob/main/qualificacao_TeX/__main-qualificacao.pdf`
+👉 https://github.com/sales-man/JOAO-PPCA-2025-QUALI/blob/main/qualificacao_TeX/__main-qualificacao.pdf
 
 ---
 
