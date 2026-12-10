@@ -1,4 +1,4 @@
-# [Métodos de Controle e Roteamento para AGVs - Estudo Comparativo de Algoritmos Implementados em Protótipo Real / Projeto de Qualificação de Mestrado]
+# Métodos de Controle e Roteamento para AGVs - Estudo Comparativo de Algoritmos Implementados em Protótipo Real / Projeto de Qualificação de Mestrado
 
 Este repositório contém o material de pesquisa, códigos-fonte, experimentos e documentação textual referentes ao **Exame de Qualificação de Mestrado**, desenvolvido no âmbito do **Programa de Pós-Graduação em Computação Aplicada (PPCA)**, vinculado ao **Núcleo de Desenvolvimento Amazônico em Engenharia (NDAE)**, da **Universidade Federal do Pará (UFPA)**, sob orientação do Prof. Dr. Marcos Tulio Amaris Gonzalez.
 
