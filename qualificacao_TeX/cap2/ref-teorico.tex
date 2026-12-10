@@ -59,12 +59,15 @@ Nesse sentido, a avaliação experimental de métodos de roteamento em um protó
 
 Assim, os algoritmos apresentados por \cite{cormen2012algoritmos} fornecem a fundamentação algorítmica necessária para compreender o problema de roteamento como um problema de grafos, enquanto métodos de controle e técnicas específicas de robótica permitem realizar a transposição do caminho calculado para o movimento físico do AGV. Essa separação entre planejamento e execução constitui uma base conceitual para o desenvolvimento e avaliação de sistemas experimentais, permitindo analisar individualmente os métodos de roteamento e, posteriormente, verificar seu comportamento quando integrados a uma plataforma robótica real.
 
+\begin{comment}
 \section{Algoritmo de Dijkstra e *outros}
 O problema de determinação de rotas para veículos guiados automaticamente pode ser formalizado como um problema de caminhos em grafos. Nessa representação, o ambiente de circulação é modelado por um grafo (G=(V,E)), no qual (V) representa o conjunto de posições ou pontos relevantes do ambiente e (E) representa as conexões possíveis entre essas posições \cite{cormen2012algoritmos}. A cada aresta pode ser associado um peso correspondente ao custo de utilização daquele segmento, como distância, tempo estimado de deslocamento ou outro critério definido para o sistema. A partir dessa representação, o problema de roteamento pode ser formulado como a determinação de um caminho de menor custo entre um vértice de origem e um vértice de destino.
 
 Em \cite{cormen2012algoritmos} são apresentados os problemas de caminhos mínimos como uma classe fundamental dos algoritmos em grafos. No problema de caminhos mínimos de origem única, busca-se determinar os menores custos de deslocamento a partir de um vértice de origem (s) para os demais vértices alcançáveis do grafo. Um conceito fundamental para esses algoritmos é o processo de relaxamento de arestas, no qual a estimativa do menor custo para alcançar um vértice é atualizada quando é encontrado um caminho de menor custo. Considerando uma aresta ((u,v)) com peso (w(u,v)), a atualização pode ser expressa por:
 
 \(d[v] > d[u] + w(u,v)\)
+
+\end{comment}
 
 %\section{Plataformas e Simuladores de experimentação com AGV}
 

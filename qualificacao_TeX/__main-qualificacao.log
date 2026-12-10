@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.12)  3 DEC 2026 09:26
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.12)  10 DEC 2026 16:49
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1033,7 +1033,7 @@ Overfull \hbox (4.25366pt too wide) in paragraph at lines 8--9
 ma-ção da lo-gís-tica in-terna, destacam-
  []
 
-<cap2/ref/agv1953.jpg, id=247, 301.125pt x 301.125pt>
+<cap2/ref/agv1953.jpg, id=238, 301.125pt x 301.125pt>
 File: cap2/ref/agv1953.jpg Graphic file (type jpg)
 <use cap2/ref/agv1953.jpg>
 Package pdftex.def Info: cap2/ref/agv1953.jpg  used on input line 12.
@@ -1043,17 +1043,17 @@ Package pdftex.def Info: cap2/ref/agv1953.jpg  used on input line 12.
 
 
 
- <./cap2/ref/agv1953.jpg>] [21] [22] [23] [24] [25]) [26]
+ <./cap2/ref/agv1953.jpg>] [21] [22] [23] [24]) [25]
 \openout2 = `cap3/rsl.aux'.
 
  (cap3/rsl.tex
 Cap\'{\i }tulo 3.
-(RSL/1_intro.tex [27
+(RSL/1_intro.tex [26
 
 
 
 
-]) (RSL/2_method.tex [28] [29]
+]) (RSL/2_method.tex [27] [28]
 (C:\Program Files\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
@@ -1073,36 +1073,35 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [30]) (RSL/3_result.tex
-[31] [32]) (RSL/4_conclus.tex [33])) [34]
+ [29]) (RSL/3_result.tex
+[30] [31]) (RSL/4_conclus.tex [32])) [33]
 \openout2 = `cap4/metodologia.aux'.
 
  (cap4/metodologia.tex
 Cap\'{\i }tulo 4.
-[35
+[34
 
 
 
 
-]
-<cap4/EstruturaGeral.png, id=398, 497.86pt x 509.905pt>
+] [35]
+<cap4/EstruturaGeral.png, id=385, 497.86pt x 509.905pt>
 File: cap4/EstruturaGeral.png Graphic file (type png)
 <use cap4/EstruturaGeral.png>
-Package pdftex.def Info: cap4/EstruturaGeral.png  used on input line 44.
+Package pdftex.def Info: cap4/EstruturaGeral.png  used on input line 46.
 (pdftex.def)             Requested size: 341.25pt x 349.51624pt.
- [36]
-<cap4/chassi.png, id=404, 722.7pt x 963.6pt>
+<cap4/chassi.png, id=386, 722.7pt x 963.6pt>
 File: cap4/chassi.png Graphic file (type png)
 <use cap4/chassi.png>
-Package pdftex.def Info: cap4/chassi.png  used on input line 58.
+Package pdftex.def Info: cap4/chassi.png  used on input line 60.
 (pdftex.def)             Requested size: 227.5pt x 303.32976pt.
-) [37 <./cap4/EstruturaGeral.png>] [38 <./cap4/chassi.png>]
+) [36 <./cap4/EstruturaGeral.png>] [37 <./cap4/chassi.png>]
 \openout2 = `cap5/crono-result.aux'.
 
 
 (cap5/crono-result.tex
 Cap\'{\i }tulo 5.
-<cap5/crono.png, id=415, 1078.0275pt x 581.17125pt>
+<cap5/crono.png, id=398, 1078.0275pt x 581.17125pt>
 File: cap5/crono.png Graphic file (type png)
 <use cap5/crono.png>
 Package pdftex.def Info: cap5/crono.png  used on input line 9.
@@ -1112,7 +1111,7 @@ Overfull \hbox (22.75139pt too wide) in paragraph at lines 9--10
  [][] 
  []
 
-) [39
+) [38
 
 
 
@@ -1123,11 +1122,11 @@ Overfull \hbox (22.75139pt too wide) in paragraph at lines 9--10
 
 
 bibitemlist
-[40
+[39
 
 
 
-]) [41]
+]) [40]
 \tf@lof=\write6
 \openout6 = `__main-qualificacao.lof'.
 
@@ -1146,23 +1145,17 @@ bibitemlist
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
-
-
-Package rerunfilecheck Warning: File `__main-qualificacao.brf' has changed.
-(rerunfilecheck)                Rerun to get bibliographical references right.
-
-Package rerunfilecheck Info: Checksums for `__main-qualificacao.brf':
-(rerunfilecheck)             Before: 696DF15673B4DB1B25EBAAE9B6F91051;1893
-(rerunfilecheck)             After:  B2D6775D89560A12678DC7F6119B96C3;1893.
+Package rerunfilecheck Info: File `__main-qualificacao.brf' has not changed.
+(rerunfilecheck)             Checksum: 4676E7430771BC29222E8C9D6C8D2A3C;1726.
  ) 
 Here is how much of TeX's memory you used:
- 21029 strings out of 467871
- 341438 string characters out of 5428442
- 1190286 words of memory out of 5000000
- 49221 multiletter control sequences out of 15000+600000
- 694004 words of font info for 166 fonts, out of 8000000 for 9000
+ 21023 strings out of 467871
+ 341418 string characters out of 5428442
+ 1190189 words of memory out of 5000000
+ 49217 multiletter control sequences out of 15000+600000
+ 694101 words of font info for 167 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,12n,107p,1100b,1274s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,12n,107p,1571b,1274s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Program Files/M
 iKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Program Files/MiKTeX/fonts/type1/pub
 lic/lm/lmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/P
@@ -1172,9 +1165,9 @@ ss10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmss12.pfb><C:/Program
 Files/MiKTeX/fonts/type1/public/lm/lmss17.pfb><C:/Program Files/MiKTeX/fonts/ty
 pe1/public/lm/lmssbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy1
 0.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt10.pfb>
-Output written on __main-qualificacao.pdf (42 pages, 3758592 bytes).
+Output written on __main-qualificacao.pdf (41 pages, 3753389 bytes).
 PDF statistics:
- 712 PDF objects out of 1000 (max. 8388607)
- 145 named destinations out of 1000 (max. 500000)
- 40354 words of extra memory for PDF output out of 42996 (max. 10000000)
+ 684 PDF objects out of 1000 (max. 8388607)
+ 141 named destinations out of 1000 (max. 500000)
+ 40330 words of extra memory for PDF output out of 42996 (max. 10000000)
 
