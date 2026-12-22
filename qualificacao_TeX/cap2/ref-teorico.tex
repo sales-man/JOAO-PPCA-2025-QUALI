@@ -73,3 +73,45 @@ Em \cite{cormen2012algoritmos} são apresentados os problemas de caminhos mínim
 
 %\section{Arena}
 
+\section{Avaliação Estatística e Testes de Hipótese}
+\label{sec:fundamentacao-estatistica}
+
+Em experimentos envolvendo sistemas robóticos físicos e ambientes embarcados, as medições empíricas estão sujeitas a variações estocásticas decorrentes de fatores como ruído sensorial, atrito mecânico, flutuações de tensão e atrasos de escalonamento do sistema operacional. Consequentemente, a simples comparação de médias aritméticas entre diferentes algoritmos pode conduzir a interpretações imprecisas, uma vez que pequenas diferenças observadas podem resultar apenas de variabilidade aleatória do ambiente. Para assegurar rigor científico e validar se as diferenças de desempenho entre algoritmos ou cenários são reais, empregam-se testes de hipótese estatística.
+
+\subsection{Nível de Significância e Valor-\textit{p}}
+\label{subsec:nivel-significancia}
+
+Na inferência estatística clássica, formula-se inicialmente uma hipótese nula ($H_0$), que pressupõe a inexistência de diferença significativa entre os grupos avaliados (isto é, os algoritmos apresentam desempenho equivalente), e uma hipótese alternativa ($H_1$), que estabelece a existência de diferença estatisticamente relevante entre eles.
+
+Para decidir pela rejeição ou não de $H_0$, define-se previamente o nível de significância ($\alpha$), que representa a probabilidade máxima aceitável de cometer um erro do Tipo I (rejeitar $H_0$ quando ela é verdadeira, gerando um falso positivo). Na literatura de engenharia e computação experimental, adota-se convencionalmente $\alpha = 0,05$, o que corresponde a um nível de confiança de $95\%$. A partir dos dados experimentais, o teste calcula o valor-\textit{p} (\textit{p-value}): caso $p < \alpha$, rejeita-se $H_0$ e conclui-se que há diferença estatisticamente significativa entre os grupos; caso contrário ($p \ge \alpha$), não há evidências suficientes para afirmar que os desempenhos diferem além do ruído experimental.
+
+\subsection{Testes Paramétricos e Não Paramétricos}
+\label{subsec:testes-parametricos-nao-parametricos}
+
+A escolha do teste estatístico adequado depende da quantidade de grupos comparados e da distribuição dos dados amostrais, verificada previamente por meio de testes de aderência à normalidade, como o teste de Shapiro-Wilk:
+
+\begin{itemize}
+	\item \textbf{Testes Paramétricos:} Pressupõem que os dados seguem uma distribuição normal (Gaussiana) e apresentam homogeneidade de variâncias. Quando se deseja comparar a média de exatamente dois grupos (por exemplo, dois algoritmos em um mesmo cenário ou a comparação entre o modelo simulado e o protótipo físico), utiliza-se o \textbf{Teste \textit{t} de Student}. Quando a análise envolve três ou mais grupos simultaneamente (como a comparação conjunta de múltiplos algoritmos ou a evolução do desempenho entre os cenários $4\times4$, $6\times6$ e $8\times8$), emprega-se a \textbf{Análise de Variância (ANOVA)}, complementada por testes \textit{post-hoc} (como o teste de Tukey) para identificar quais pares específicos diferem entre si.
+	
+	\item \textbf{Testes Não Paramétricos:} Em ensaios físicos com robôs móveis, ocorrências pontuais como derrapagens ou falhas momentâneas de leitura podem gerar valores atípicos (\textit{outliers}) que violam o pressuposto de normalidade. Nesses casos, aplicam-se testes baseados em medianas e postos (\textit{rankings}), livres de suposições sobre a forma da distribuição. Para a comparação entre dois grupos, utiliza-se o \textbf{Teste de Mann-Whitney} (para amostras independentes) ou o \textbf{Teste de Wilcoxon} (para amostras pareadas). Para a comparação simultânea de três ou mais grupos não normais, utiliza-se o \textbf{Teste de Kruskal-Wallis}, equivalente não paramétrico da ANOVA.
+\end{itemize}
+
+A Tabela~\ref{tab:resumo-testes-estatisticos} sintetiza os critérios de seleção dos testes de hipótese aplicáveis à avaliação comparativa de algoritmos.
+
+\begin{table}[htb]
+	\centering
+	\caption{Critérios de seleção de testes de hipótese estatística conforme a natureza dos dados.}
+	\label{tab:resumo-testes-estatisticos}
+	\begin{tabular}{p{4.8cm} p{4.8cm} p{5.0cm}}
+		\toprule
+		\textbf{Escopo da Comparação} & \textbf{Dados Normais (Paramétricos)} & \textbf{Dados Não Normais (Não Paramétricos)} \\
+		\midrule
+		\textbf{Dois grupos} (ex.: Algoritmo A vs.\ B, ou Simulado vs.\ Físico) & Teste \textit{t} de Student & Teste de Mann-Whitney (independentes) ou Wilcoxon (pareados) \\
+		\addlinespace
+		\textbf{Três ou mais grupos} (ex.: múltiplos algoritmos ou cenários $4\times4$, $6\times6$, $8\times8$) & Análise de Variância (ANOVA) & Teste de Kruskal-Wallis \\
+		\bottomrule
+	\end{tabular}
+	\fonte{Elaborado pelo autor (2026).}
+\end{table}
+
+

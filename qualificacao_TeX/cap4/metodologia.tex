@@ -17,11 +17,9 @@ Como procedimento técnico, a pesquisa compreende o desenvolvimento de um artefa
 
 Embora a pesquisa possua caráter predominantemente experimental, o desenvolvimento do artefato é inspirado em princípios da Design Science Research (DSR), especialmente no que se refere às etapas de concepção, construção e avaliação do artefato computacional. Entretanto, diferentemente de pesquisas tipicamente enquadradas como Design Science Research, o foco desta investigação não reside na proposição de um novo artefato como principal contribuição científica, mas na utilização do artefato desenvolvido como infraestrutura experimental para geração de benchmarks padronizados de diferentes algoritmos de controle e roteamento em condições reais de operação.
 
-\section{Visão Geral da Pesquisa}
-\label{sec:visao-pesquisa}
 
-\textbf{Modelagem do Problema}
-\label{subsec:modelprob}
+\section{Modelagem do Problema}
+\label{sec:modelprob}
 No contexto da pesquisa, o problema a ser modelado foca em como desenvolver um Veículo Guiado Automaticamente (AGV) que seja capaz de encontrar a melhor rota possível dentro de um conjunto não ordenado de destinos em um cenário pré-estabelecido.
 O objetivo central é a criação de um sistema de transporte autônomo para ambientes mapeados e organizados, como armazéns logísticos, visando aumentar a produtividade.
 
@@ -34,12 +32,9 @@ A interação é baseada em três pilares fundamentais:
 \item \textbf{Robustez e Inteligência}: Lógica de controle para lidar com as situações e executar as tarefas complexas de navegação.
 \end{itemize}
 
-%\section{Desenvolvimento do Artefato Experimental}
-%\label{sec:devagv}
-
-\textbf{Arquitetura Geral}
-\label{subsec:design}
-O design do AGV seguiu uma estrutura de automação dividida em quatro elementos principais: controle, comando, força e sinal, que se retroalimentam. O AGV foi projetado como um veículo seguidor de linha em pequena escala, utilizando um chassi de acrílico com motores DC e rodas para locomoção.
+\section{Arquitetura Conceitual e Protótipo}
+\label{sec:arquitetura-prototipo}
+O AGV foi projetado como um veículo seguidor de linha em pequena escala, utilizando um chassi de acrílico com motores DC e rodas para locomoção. O design do AGV seguiu uma arquitetura estruturada de automação dividida em quatro elementos principais: controle, comando, força e sinal, que se retroalimentam, exibido na \autoref{fig:Arquitetura do AGV}, onde o elemento de controle processa os estados do veículo, compara a trajetória ou referência desejada com o comportamento real medido e calcula as ações corretivas necessárias; o elemento de comando traduz essas decisões lógicas e algorítmicas em instruções operacionais e referências de atuação (como velocidade, direção, frenagem ou tarefas de missão); o elemento de força converte os comandos em energia mecânica ou potência elétrica aplicada aos atuadores, motores de tração, esterçamento e sistemas de elevação/carga para mover o AGV no ambiente; e o elemento de sinal capta grandezas físicas do próprio veículo e do entorno (via sensores, encoders, unidades inerciais, visão/LIDAR ou barramentos de comunicação) e retorna essas informações ao sistema para o elemento de controle e assim fechar a malha de retroalimentação.
 
 \begin{figure}[htbp]
     \centering
@@ -48,35 +43,123 @@ O design do AGV seguiu uma estrutura de automação dividida em quatro elementos
     \label{fig:Arquitetura do AGV}
 \end{figure}
 
-\textbf{Prototipo}
-\label{subsec:prototipo}
-Esta etapa envolveu testes e revisões sucessivas da arquitetura:
-Seleção da Placa de Controle: Se decidiu por utilizar Raspberry Pi 3 Model B+ devido seu poder de processamento intermediário, interação com elementos de baixo nível utilizando linguagem de alto nível, com suporte a sistema operacional, baixo custo e fácil disponibilidade em mercados online.
-Seleção de Sensores e Atuadores: Optou-se por motores DC de xVolts, do driver de motor L293D e sensores infravermelhos TCRT5000, devido a alta disponibilidade em mercados online para adquirir, e serem componentes amplamente utilizados e com bastante documentação para desenvolvimento.
-Seleção de Chassi: Optou-se por rodas simples de x cm e um chassi de acrílico com estrutura e formato versátil e robusto, que permitisse ajustes e incrementos de componentes futuros.
+Na etapa de desenvolvimento do protótipo, envolveu testes e revisões sucessivas da arquitetura, de acordo como descrito a seguir para cada elemento estrutural:
+\begin{itemize}
+	\item Seleção da Placa de Controle: Se decidiu por utilizar Raspberry Pi 3 Model B+ devido seu poder de processamento intermediário, interação com elementos de baixo nível utilizando linguagem de alto nível, com suporte a sistema operacional, baixo custo e fácil disponibilidade em mercados online.
+	\item Seleção de Sensores, Driver's de Comando, e Atuadores: Optou-se por motores DC de 3-6Volts, do driver de motor L293D e sensores infravermelhos TCRT5000, devido a alta disponibilidade em mercados online para adquirir, e serem componentes amplamente utilizados e com bastante documentação para desenvolvimento.
+	\item Seleção de Chassi: Optou-se por 4 rodas de 65mm e um chassi de acrílico de 26cm de comprimento por 15cm de largura, com estrutura e formato versátil e robusto, que permitisse ajustes e incrementos de componentes futuros. O modelo utilizado também encontrasse disponível na internet modelado em formato para impressão 3D, como mostra \autoref{fig:Chassi}. Facilitando ainda mais a reprodutibilidade do protótipo.
+\end{itemize}
+
+
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.5\textwidth]{cap4/chassi.png}
+    \includegraphics[width=0.5\textwidth]{cap4/chassi2.png}
     \caption{Chassi utilizado no AGV.}
     \label{fig:Chassi}
 \end{figure}
 
+%----------------------------------------%
 
-%\textbf{Software}
-%\label{subsec:Software}
+\section{Planejamento Experimental e Estudo Comparativo}
+\label{sec:planejamento-experimental}
 
-%\subsection{Estrutura Algorítmica}
-%\label{subsec:estrutura-alg}
+Para avaliar quantitativamente o desempenho dos algoritmos de controle e roteamento em condições reais de operação e investigar a aderência entre o comportamento simulado e o físico (\textit{Sim-to-Real}), os experimentos serão conduzidos de forma controlada, sistemática e reprodutível sobre o \textit{testbed} desenvolvido.
 
-%\section{Planejamento Experimental}
-%\label{plan-exper}
-%- Algoritmos Avaliados;
-%- Cenários Experimentais;
-%- Variáveis Controladas;
-%- Métricas de Avaliação;
+\subsection{Procedimento de Execução dos Experimentos}
+\label{subsec:procedimento-experimentos}
 
-%\section{Procedimentos Experimentais}
+Cada rodada experimental seguirá um protocolo padronizado composto pelas seguintes etapas:
 
-%\section{Coleta de Dados e Métodos de Análise de Dados}
-%\label{sec:coleta-dados}
+\begin{enumerate}
+	\item \textbf{Preparação e Calibração do Ambiente:} Verificação da iluminação ambiente, limpeza da pista física e calibração limiar dos sensores infravermelhos TCRT5000 para minimizar interferências externas na detecção das faixas pretas, interseções transversais e pontos médios de parada.
+	
+	\item \textbf{Padronização de Hardware e Carga:} Garantia de nível de tensão nominal padronizado na alimentação dos motores DC e da Raspberry Pi 3 Model B+ antes de cada bateria de testes, evitando variações de torque e velocidade decorrentes da descarga da bateria.
+	
+	\item \textbf{Configuração da Missão no Digital Twin:} Definição do grafo correspondente ao cenário avaliado no sistema de Digital Twin, estabelecendo o vértice de origem e o conjunto não ordenado de vértices de destino (estações de coleta e entrega) a serem visitados pelo AGV.
+	
+	\item \textbf{Execução e Registro de Telemetria:} O algoritmo de roteamento calcula a sequência de deslocamento e o algoritmo de controle executa a navegação física ao longo da malha. Durante todo o percurso, um módulo de \textit{logging} embarcado na Raspberry Pi e sincronizado com o Digital Twin registra, em arquivo estruturado (CSV), os carimbos de tempo (\textit{timestamps}), leituras dos sensores, sinais PWM enviados ao driver L293D, nós visitados e uso de recursos computacionais.
+	
+	\item \textbf{Repetibilidade Estatística:} Para mitigar efeitos estocásticos inerentes ao mundo físico (como derrapagem, ruído sensorial e atrasos de escalonamento do sistema operacional), cada combinação de algoritmo e cenário será executada $N = 15$ vezes (podendo ser ampliada para $30$ repetições conforme viabilidade temporal), extraindo-se a média, o desvio padrão, os valores mínimo e máximo e o intervalo de confiança.
+\end{enumerate}
+
+\subsection{Cenários Experimentais (Malhas $4\times4$, $6\times6$ e $8\times8$)}
+\label{subsec:cenarios-experimentais}
+
+Com o objetivo de analisar a escalabilidade computacional e o comportamento físico dos algoritmos frente ao aumento da complexidade topológica do ambiente de armazenagem, foram definidos três cenários estruturados em malhas regulares modeladas como grafos $G = (V, E)$, cujas características estruturais estão sintetizadas na Tabela~\ref{tab:cenarios-experimentais}.
+
+\begin{table}[htb]
+	\centering
+	\caption{Caracterização estrutural dos cenários experimentais em malha.}
+	\label{tab:cenarios-experimentais}
+	\resizebox{\textwidth}{!}{%
+		\begin{tabular}{p{3.6cm} p{4.0cm} p{4.2cm} p{4.4cm}}
+			\toprule
+			\textbf{Característica} & \textbf{Cenário 1: Pequeno ($4 \times 4$)} & \textbf{Cenário 2: Médio ($6 \times 6$)} & \textbf{Cenário 3: Grande ($8 \times 8$)} \\
+			\midrule
+			\textbf{Dimensão da Malha} & $4 \times 4$ interseções & $6 \times 6$ interseções & $8 \times 8$ interseções \\
+			\addlinespace
+			\textbf{Número de Vértices ($|V|$)} & $16$ nós & $36$ nós & $64$ nós \\
+			\addlinespace
+			\textbf{Número de Arestas ($|E|$)} & $24$ segmentos & $60$ segmentos & $112$ segmentos \\
+			\addlinespace
+			\textbf{Complexidade de Decisão} & Baixa (rotas curtas e poucas ramificações) & Intermediária (múltiplos caminhos alternativos) & Alta (maior profundidade de busca e densidade de curvas) \\
+			\addlinespace
+			\textbf{Objetivo da Avaliação} & Validação funcional, sintonia fina de controle e linha de base (\textit{baseline}) & Análise de compromisso entre distância percorrida e número de manobras & Avaliação de escalabilidade, sobrecarga na CPU embarcada e acúmulo de erros físicos \\
+			\bottomrule
+		\end{tabular}%
+	}
+	\fonte{Elaborado pelo autor (2026).}
+\end{table}
+
+Em cada um dos três cenários, serão estabelecidas instâncias padronizadas de missões com diferentes quantidades de pontos de parada (por exemplo, rotas ponto a ponto e rotas com múltiplos destinos não ordenados), permitindo observar como o crescimento do espaço de estados impacta tanto o tempo de planejamento quanto a estabilidade física do veículo.
+
+\subsection{Métricas de Avaliação}
+\label{subsec:metricas-avaliacao}
+
+Para capturar tanto a eficiência algorítmica quanto as restrições físicas do protótipo embarcado, o desempenho será mensurado por meio de quatro grupos de métricas quantitativas:
+
+\begin{enumerate}
+	\item \textbf{Métricas de Roteamento e Eficiência Logística:}
+	\begin{itemize}
+		\item \textbf{Tempo de Planejamento ($T_{\text{plan}}$):} Tempo computacional (em milissegundos) demandado pelo algoritmo na Raspberry Pi para calcular a rota completa até a definição do trajeto.
+		\item \textbf{Custo ou Comprimento Total da Rota ($L_{\text{rota}}$):} Distância física total percorrida (em metros) ou soma dos pesos das arestas selecionadas até a conclusão de todos os destinos da missão.
+		\item \textbf{Tempo Total de Missão ou \textit{Makespan} ($T_{\text{missão}}$):} Intervalo total decorrido (em segundos) desde a partida no nó de origem até a estabilização no último nó de destino, englobando deslocamentos em reta, desacelerações, giros nas interseções e paradas nos pontos médios.
+	\end{itemize}
+	
+	\item \textbf{Métricas de Controle e Precisão de Navegação:}
+	\begin{itemize}
+		\item \textbf{Erro Lateral Médio de Seguimento ($\text{RMSE}_{\text{linha}}$ ou $\text{IAE}$):} Medida do desvio acumulado entre o eixo central do arranjo de sensores infravermelhos TCRT5000 e a faixa guia ao longo do trajeto.
+		\item \textbf{Taxa de Falha ou Perda de Trajetória ($R_{\text{falha}}$):} Percentual de execuções em que o AGV perde a referência da linha ou falha na identificação de interseções transversais, exigindo intervenção ou rotina de recuperação.
+	\end{itemize}
+	
+	\item \textbf{Métricas de Desempenho Computacional Embarcado:}
+	\begin{itemize}
+		\item \textbf{Utilização de CPU e Memória RAM:} Percentual médio e de pico de processamento e alocação de memória na Raspberry Pi 3 Model B+ durante a execução simultânea das rotinas de roteamento, controle e comunicação com o Digital Twin.
+	\end{itemize}
+	
+	\item \textbf{Métricas de Aderência Digital Twin vs.\ Mundo Real (\textit{Sim-to-Real}):}
+	\begin{itemize}
+		\item \textbf{Desvio Relativo \textit{Sim-to-Real} ($\Delta_{\text{Sim-Real}}$):} Diferença percentual entre o tempo estimado e o percurso previsto no Digital Twin e os valores efetivamente medidos no protótipo físico, calculada conforme a Equação~\eqref{eq:desvio-sim-real}:
+	\end{itemize}
+\end{enumerate}
+
+\begin{equation}
+	\label{eq:desvio-sim-real}
+	\Delta_{\text{Sim-Real}}\,(\%) = \frac{\left| V_{\text{real}} - V_{\text{sim}} \right|}{V_{\text{sim}}} \times 100
+\end{equation}
+
+\noindent em que $V_{\text{real}}$ representa o valor empírico coletado no protótipo físico e $V_{\text{sim}}$ corresponde ao valor obtido na simulação do Digital Twin.
+
+\subsection{Estratégia de Análise e Estudo Comparativo dos Algoritmos}
+\label{subsec:estrategia-comparativa}
+
+O estudo comparativo será conduzido em três eixos analíticos complementares:
+
+\begin{enumerate}
+	\item \textbf{Comparação Intrapista (Algoritmo vs.\ Algoritmo no mesmo cenário):} Dentro de cada cenário ($4\times4$, $6\times6$ e $8\times8$), os algoritmos avaliados serão submetidos exatamente às mesmas instâncias de origem e destinos. A comparação verificará se rotas teoricamente ótimas em distância (menor soma de pesos no grafo) resultam, na prática, no menor \textit{makespan}, considerando que rotas com maior número de conversões de $90^\circ$ impõem penalidades físicas de frenagem e giro ao chassi.
+	
+	\item \textbf{Análise de Escalabilidade Intercenários ($4\times4 \rightarrow 6\times6 \rightarrow 8\times8$):} Os resultados médios e desvios padrão serão consolidados em curvas de crescimento e tabelas comparativas ao longo das três dimensões de malha. Essa análise permitirá identificar pontos de saturação do hardware embarcado (Raspberry Pi 3) e avaliar como o aumento do número de vértices e interseções degrada o tempo de resposta ou amplifica erros acumulados de atuação motora.
+	
+	\item \textbf{Análise de Discrepância \textit{Sim-to-Real} e Validação Estatística:} Os dados coletados no protótipo físico serão confrontados com os resultados do Digital Twin para quantificar o impacto de fatores não idealizados (atrito, inércia, latência de leitura dos sensores e ruído). Para assegurar rigor científico às conclusões, os dados obtidos nas repetições serão submetidos a testes de hipótese estatística vistos no \autoref{sec:fundamentacao-estatistica}, aplicando-se análise de variância (ANOVA) ou teste \textit{t} de Student para amostras com distribuição normal, ou testes não paramétricos (Kruskal-Wallis ou Wilcoxon) caso os dados não apresentem normalidade, adotando-se nível de significância de $\alpha = 0,05$.
+\end{enumerate}
