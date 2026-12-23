@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.12)  22 DEC 2026 17:52
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.12)  23 DEC 2026 14:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1302,13 +1302,19 @@ bibitemlist
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
-Package rerunfilecheck Info: File `__main-qualificacao.brf' has not changed.
-(rerunfilecheck)             Checksum: 14FEA832E8C1F6EB0D1E0D828C4B1409;1726.
+
+
+Package rerunfilecheck Warning: File `__main-qualificacao.brf' has changed.
+(rerunfilecheck)                Rerun to get bibliographical references right.
+
+Package rerunfilecheck Info: Checksums for `__main-qualificacao.brf':
+(rerunfilecheck)             Before: B15DAC590EBFCDE3A7F909778B0F8B7D;1726
+(rerunfilecheck)             After:  14FEA832E8C1F6EB0D1E0D828C4B1409;1726.
  ) 
 Here is how much of TeX's memory you used:
  21882 strings out of 467871
  352738 string characters out of 5428442
- 1203284 words of memory out of 5000000
+ 1203274 words of memory out of 5000000
  49961 multiletter control sequences out of 15000+600000
  726869 words of font info for 211 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -1325,7 +1331,7 @@ pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Program Fil
 es/MiKTeX/fonts/type1/public/lm/lmsso12.pfb><C:/Program Files/MiKTeX/fonts/type
 1/public/lm/lmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy8.pfb
 ><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt10.pfb>
-Output written on __main-qualificacao.pdf (47 pages, 5831254 bytes).
+Output written on __main-qualificacao.pdf (47 pages, 5831266 bytes).
 PDF statistics:
  807 PDF objects out of 1000 (max. 8388607)
  171 named destinations out of 1000 (max. 500000)
